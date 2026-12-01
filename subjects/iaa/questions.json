@@ -10,23 +10,23 @@
     "options": [
       {
         "letter": "A",
-        "text": "Q10"
+        "text": "101101"
       },
       {
         "letter": "B",
-        "text": "Q9"
+        "text": "110101"
       },
       {
         "letter": "C",
-        "text": "Q8"
+        "text": "101011"
       },
       {
         "letter": "D",
-        "text": "If you'd like me to read and explain the rest of the questions in detail, scroll down on the page so they come into view and ask again!"
+        "text": "111001"
       }
     ],
-    "correct_text": "Q10",
-    "explanation": ". Recorded Answer Key (Questions 2–10",
+    "correct_text": "101101",
+    "explanation": "45 = 32 + 8 + 4 + 1 = 101101 in binary.",
     "difficulty": "Easy"
   },
   {
@@ -306,27 +306,27 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 1: Asymptotic Notations & Sorting Foundations",
     "topic": "Assignment 1 - Q1",
-    "question": "Which of the following is the correct description of ? (110101011) 2 (653) 8 (645) 8 (651) 8 (643) 8 6 5 3 (653) 8 Θ(g(n))",
+    "question": "Which of the following is the correct description of Θ(g(n))?",
     "options": [
       {
         "letter": "A",
-        "text": "Q7"
+        "text": "For every constants c₁ and c₂, there is an n₀ such that for all n ≥ n₀ we have c₁g(n) ≤ f(n) ≤ c₂g(n)."
       },
       {
         "letter": "B",
-        "text": ","
+        "text": "There exist constants c₁ > 0, c₂ > 0, and some n₀ such that for all n ≥ n₀ we have c₁g(n) ≤ f(n) ≤ c₂g(n)."
       },
       {
         "letter": "C",
-        "text": ", and"
+        "text": "There is some c and some n₀ such that for all n ≥ n₀ we have f(n) ≤ c·g(n)."
       },
       {
         "letter": "D",
-        "text": "along with the green confirmation box). Here is the exact status for"
+        "text": "None of the above."
       }
     ],
-    "correct_text": ",",
-    "explanation": "Official accepted solution for Introduction to Algorithms and Analysis (Week 1: Asymptotic Notations & Sorting Foundations).",
+    "correct_text": "There exist constants c₁ > 0, c₂ > 0, and some n₀ such that for all n ≥ n₀ we have c₁g(n) ≤ f(n) ≤ c₂g(n).",
+    "explanation": "By definition, f(n) = Θ(g(n)) if there exist positive constants c₁, c₂, and n₀ such that 0 ≤ c₁g(n) ≤ f(n) ≤ c₂g(n) for all n ≥ n₀.",
     "difficulty": "Easy"
   },
   {
@@ -1206,27 +1206,27 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 4: Sorting in Linear Time & Order Statistics",
     "topic": "Assignment 4 - Q1",
-    "question": "The lower bound of for sorting applies only to:",
+    "question": "Which of the following sorting algorithms is NOT a comparison-based sorting algorithm?",
     "options": [
       {
         "letter": "A",
-        "text": "was selected on your attempt) Ω(n logn) n! log (n!) =2 Ω(n logn)"
+        "text": "Counting Sort"
       },
       {
         "letter": "B",
-        "text": "Q5"
+        "text": "Merge Sort"
       },
       {
         "letter": "C",
-        "text": "Q9"
+        "text": "Quick Sort"
       },
       {
         "letter": "D",
-        "text": "(Note: option"
+        "text": "Heap Sort"
       }
     ],
-    "correct_text": "Q5",
-    "explanation": "Any comparison-based sorting algorithm can be modeled as a binary decision tree with leaves, requiring at least comparisons in the worst case. Non- comparison sorting algorithms like Counting Sort, Radix Sort, and Bucket Sort bypass this bound.",
+    "correct_text": "Counting Sort",
+    "explanation": "Counting Sort is a non-comparison-based integer sorting algorithm that runs in O(n + k) linear time, whereas Merge Sort, Quick Sort, and Heap Sort are comparison-based.",
     "difficulty": "Medium"
   },
   {
@@ -2406,27 +2406,27 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q1",
-    "question": "Which one of the following is correct",
+    "question": "What is the space complexity of representing a graph G = (V, E) using an Adjacency Matrix?",
     "options": [
       {
         "letter": "A",
-        "text": "Q8"
+        "text": "O(|V| + |E|)"
       },
       {
         "letter": "B",
-        "text": "Q9"
+        "text": "O(|V|²)"
       },
       {
         "letter": "C",
-        "text": "Q10"
+        "text": "O(|E|²)"
       },
       {
         "letter": "D",
-        "text": "n O(n )2 4 5 (n + 1) × (n + 1) O(1) O(n )2"
+        "text": "O(|V| log |V|)"
       }
     ],
-    "correct_text": "n O(n )2 4 5 (n + 1) × (n + 1) O(1) O(n )2",
-    "explanation": "(a",
+    "correct_text": "O(|V|²)",
+    "explanation": "An adjacency matrix for a graph with |V| vertices uses a |V| × |V| 2D array, requiring O(|V|²) space regardless of the number of edges.",
     "difficulty": "Medium"
   },
   {
@@ -3306,27 +3306,27 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 11: Disjoint Sets & Network Flow",
     "topic": "Assignment 11 - Q1",
-    "question": "Which of the following are operations in Disjoint Set data structure?",
+    "question": "Which of the following are operations in the Disjoint Set (Union-Find) data structure?",
     "options": [
       {
         "letter": "A",
-        "text": "Q8"
+        "text": "Make-Set"
       },
       {
         "letter": "B",
-        "text": "S C S →B →C 2 + 4 = 6 S →A →C 5 + (−2) = 3 S →B →A →C 2 + 1 + (−2) = 1 x x x y"
+        "text": "Find-Set"
       },
       {
         "letter": "C",
-        "text": ") Q7"
+        "text": "Union"
       },
       {
         "letter": "D",
-        "text": "Q9"
+        "text": "All of the above"
       }
     ],
-    "correct_text": "Q9",
-    "explanation": "A Disjoint-Set (Union-Find",
+    "correct_text": "All of the above",
+    "explanation": "A Disjoint-Set (Union-Find) data structure maintains a collection of non-overlapping sets using three core operations: Make-Set(x), Find-Set(x), and Union(x, y).",
     "difficulty": "Medium"
   },
   {
