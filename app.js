@@ -227,6 +227,8 @@ function buildSubjectsRegistry() {
 
 function renderSubjectCards() {
   subjectsGrid.innerHTML = '';
+  const archivedGridInit = document.getElementById('archived-subjects-grid');
+  if (archivedGridInit) archivedGridInit.innerHTML = '';
   let subjects = Object.values(subjectsMap);
 
   // Sorting Priority:
@@ -306,8 +308,24 @@ function renderSubjectCards() {
     `;
 
     card.addEventListener('click', () => selectSubject(sub.id));
-    subjectsGrid.appendChild(card);
+    if (sub.id === 'iaa') {
+      subjectsGrid.appendChild(card);
+    } else {
+      const archivedGrid = document.getElementById('archived-subjects-grid');
+      if (archivedGrid) archivedGrid.appendChild(card);
+    }
   });
+
+  const toggleArchiveBtn = document.getElementById('toggle-archive-btn');
+  const archivedGrid = document.getElementById('archived-subjects-grid');
+  if (toggleArchiveBtn && archivedGrid && !toggleArchiveBtn.dataset.bound) {
+    toggleArchiveBtn.dataset.bound = '1';
+    toggleArchiveBtn.addEventListener('click', () => {
+      const isHidden = archivedGrid.style.display === 'none';
+      archivedGrid.style.display = isHidden ? 'grid' : 'none';
+      toggleArchiveBtn.textContent = isHidden ? '📦 Hide Archived Subjects' : '📦 View Archived Subjects';
+    });
+  }
 }
 
 function selectSubject(subjectId) {

@@ -35,7 +35,7 @@
     <!-- Subject Selection Screen -->
     <section id="subject-screen" class="view-card active">
       <div class="hero-header">
-        <div class="hero-pill">📅 Internal Examination - 2 | Semester 5</div>
+        <div class="hero-pill">📅 Semester 5</div>
         <h2 class="hero-title">Select Your Subject</h2>
         <p class="hero-desc">Choose a subject from your exam schedule to practice its dedicated MCQs with randomized questions and answers.</p>
       </div>
@@ -47,6 +47,15 @@
 
       <div class="subjects-grid" id="subjects-grid">
         <!-- Rendered dynamically -->
+      </div>
+
+      <div style="margin-top: 2.5rem; text-align: center;">
+        <button id="toggle-archive-btn" class="btn btn-secondary">
+          📦 View Archived Subjects
+        </button>
+      </div>
+      <div class="subjects-grid" id="archived-subjects-grid" style="display: none; margin-top: 1.5rem;">
+        <!-- Archived subjects rendered dynamically -->
       </div>
     </section>
 
