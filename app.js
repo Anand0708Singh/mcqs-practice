@@ -230,11 +230,15 @@ function renderSubjectCards() {
   let subjects = Object.values(subjectsMap);
 
   // Sorting Priority:
+  // 0. IAA (CS163) always top priority
   // 1. Tomorrow (04/11/2026) with active questions/quiz first
   // 2. Tomorrow (04/11/2026) pending
   // 3. Other dates (03/11/2026) with active questions
   // 4. Other dates pending
   subjects.sort((a, b) => {
+    if (a.id === 'iaa') return -1;
+    if (b.id === 'iaa') return 1;
+
     const aHasQ = a.available && a.questions.length > 0 ? 1 : 0;
     const bHasQ = b.available && b.questions.length > 0 ? 1 : 0;
     const aIsTomorrow = (a.date && a.date.includes('04/11/2026')) ? 1 : 0;
