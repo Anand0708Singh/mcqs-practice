@@ -194,3 +194,12 @@ if __name__ == '__main__':
         pdf_filename='MOB503_Windows_DotNet_Units_V_VI_MCQ_Question_Bank.pdf'
     )
 
+
+    # 4. Introduction to Algorithms and Analysis (IAA)
+    generate_subject_pdf(
+        subject_dir=os.path.join(base_dir, 'subjects', 'iaa'),
+        subject_code='CS163',
+        subject_name='Introduction to Algorithms and Analysis',
+        units_subtitle='Complete 130 Question Bank (Week 0 to Week 12) — IIT Kharagpur NPTEL SWAYAM (noc26_cs163)',
+        pdf_filename='CS163_IAA_Weeks_0_to_12_MCQ_Question_Bank.pdf'
+    )

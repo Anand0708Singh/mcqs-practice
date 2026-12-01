@@ -1,8 +1,8 @@
 // Master Examination Timetable & Subjects Catalog
 // Priority Order:
 // 1. Tomorrow's Exam Subjects (04/11/2026) with Questions/Quiz Ready FIRST
-// 2. Tomorrow's Exam Subjects (04/11/2026) Pending
-// 3. Today's / Previous Exam Subjects (03/11/2026) with Questions Ready
+// 2. Core Active Subjects with Questions/Quiz Ready (e.g. Introduction to Algorithms & Analysis, Web .NET, DCN)
+// 3. Tomorrow's Exam Subjects Pending Upload
 // 4. Any remaining subjects
 const SUBJECTS_CATALOG = [
   // ==========================================
@@ -61,40 +61,25 @@ const SUBJECTS_CATALOG = [
   },
 
   // ==========================================
-  // TOMORROW'S EXAMS (04/11/2026) - PENDING QUESTION UPLOAD
+  // ACTIVE CORE SUBJECTS - QUESTIONS READY
   // ==========================================
   {
-    id: "cloud-infrastructure",
-    code: "IT5056",
-    name: "Cloud Infrastructure and Resource Management",
-    date: "04/11/2026",
-    time: "12:45 PM – 01:05 PM",
-    description: "Virtualization, IaaS/PaaS/SaaS architectures, cloud storage, containerization, and orchestration.",
-    icon: "☁️",
-    available: false,
-    totalQuestions: 0,
-    unitsCount: 0,
-    topicsCount: 0,
-    dataPath: "subjects/cloud-infrastructure/questions.json"
+    id: "iaa",
+    code: "CS163",
+    name: "Introduction to Algorithms and Analysis (IAA)",
+    date: "Semester Core",
+    time: "NPTEL / SWAYAM (noc26_cs163)",
+    description: "Weeks 0 to 12 Complete: Asymptotic Notations, Recurrences, Sorting, Randomized Quick Sort, Heaps, Hash Tables, BST & Red-Black Trees, Dynamic Order Statistics, Amortized Analysis, Graphs (BFS/DFS), MST (Prim/Kruskal), Shortest Paths (Dijkstra/Bellman-Ford/Floyd-Warshall/Johnson), Disjoint Sets, Network Flow & NP-Completeness.",
+    icon: "⚡",
+    available: true,
+    totalQuestions: 130,
+    unitsCount: 13,
+    topicsCount: 130,
+    dataPath: "subjects/iaa/questions.json",
+    scriptPath: "subjects/iaa/questions.js",
+    pdfPath: "subjects/iaa/CS163_IAA_Weeks_0_to_12_MCQ_Question_Bank.pdf",
+    dataVar: "IAA_DATA"
   },
-  {
-    id: "software-testing",
-    code: "SE504",
-    name: "Software Testing",
-    date: "04/11/2026",
-    time: "02:15 PM – 02:35 PM",
-    description: "Test life cycle, black-box & white-box methodologies, unit/integration testing, bug life cycle and QA.",
-    icon: "🧪",
-    available: false,
-    totalQuestions: 0,
-    unitsCount: 0,
-    topicsCount: 0,
-    dataPath: "subjects/software-testing/questions.json"
-  },
-
-  // ==========================================
-  // TODAY'S / COMPLETED EXAMS (03/11/2026) - QUESTIONS READY
-  // ==========================================
   {
     id: "web-dotnet",
     code: "IT5058",
@@ -129,6 +114,42 @@ const SUBJECTS_CATALOG = [
     pdfPath: "subjects/dcn/IT5052_DCN_Units_IV_V_VI_MCQ_Question_Bank.pdf",
     dataVar: "DCN_DATA"
   },
+
+  // ==========================================
+  // TOMORROW'S EXAMS (04/11/2026) - PENDING QUESTION UPLOAD
+  // ==========================================
+  {
+    id: "cloud-infrastructure",
+    code: "IT5056",
+    name: "Cloud Infrastructure and Resource Management",
+    date: "04/11/2026",
+    time: "12:45 PM – 01:05 PM",
+    description: "Virtualization, IaaS/PaaS/SaaS architectures, cloud storage, containerization, and orchestration.",
+    icon: "☁️",
+    available: false,
+    totalQuestions: 0,
+    unitsCount: 0,
+    topicsCount: 0,
+    dataPath: "subjects/cloud-infrastructure/questions.json"
+  },
+  {
+    id: "software-testing",
+    code: "SE504",
+    name: "Software Testing",
+    date: "04/11/2026",
+    time: "02:15 PM – 02:35 PM",
+    description: "Test life cycle, black-box & white-box methodologies, unit/integration testing, bug life cycle and QA.",
+    icon: "🧪",
+    available: false,
+    totalQuestions: 0,
+    unitsCount: 0,
+    topicsCount: 0,
+    dataPath: "subjects/software-testing/questions.json"
+  },
+
+  // ==========================================
+  // OTHER PENDING EXAMS
+  // ==========================================
   {
     id: "wearable-gadgets",
     code: "DWG501",

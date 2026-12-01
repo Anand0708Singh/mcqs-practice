@@ -152,6 +152,9 @@ function initData() {
   if (window.WIN_DATA && Array.isArray(window.WIN_DATA)) {
     allQuestions.push(...window.WIN_DATA);
   }
+  if (window.IAA_DATA && Array.isArray(window.IAA_DATA)) {
+    allQuestions.push(...window.IAA_DATA);
+  }
 
   if (allQuestions.length > 0) {
     buildSubjectsRegistry();

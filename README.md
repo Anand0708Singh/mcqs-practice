@@ -1,6 +1,6 @@
-# 🎓 Semester 5 Internal Examination - 2 | Multi-Subject MCQ Practice & Assessment Platform
+# 🎓 Semester Examination & NPTEL Portal | Multi-Subject MCQ Practice & Assessment Platform
 
-A responsive, high-performance web platform built for exam practice and self-assessment across all Semester 5 subjects, featuring full question and option shuffling, instant answer verification, timed mock exams, and professional PDF question banks.
+A responsive, high-performance web platform built for exam practice and self-assessment across university semester courses and NPTEL certification exams, featuring full question and option shuffling, instant answer verification, timed mock exams, and professional PDF question banks.
 
 Hosted live on **GitHub Pages**:
 👉 **[https://anand0708singh.github.io/mcqs-practice/](https://anand0708singh.github.io/mcqs-practice/)**
@@ -9,20 +9,21 @@ Hosted live on **GitHub Pages**:
 
 ## 📅 Examination Timetable & Subject Priority
 
-The homepage automatically prioritizes **tomorrow's examination subjects** (04/11/2026) that have active question banks and quizzes ready at the very top.
+The homepage automatically prioritizes **tomorrow's examination subjects** (04/11/2026) that have active question banks and quizzes ready at the very top, followed by active core course question banks.
 
-| Priority | Date | Time Slot | Subject Name | Subject Code | Status | Question Bank | Units Covered |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1️⃣ | **04/11/2026** *(Tomorrow)* | 9:00 – 9:20 AM | **Windows .NET (WPF)** | `MOB503` | 🟢 **Ready** | **100 MCQs** | Unit V & Unit VI |
-| 2️⃣ | **04/11/2026** *(Tomorrow)* | 10:30 – 10:50 AM | **Information Security** | `IT5054` | 🟢 **Ready** | **108 MCQs** | Unit V & Unit VI |
-| 3️⃣ | **04/11/2026** *(Tomorrow)* | 02:15 PM – 02:35 PM | **Machine Learning** | `AI502` | 🟢 **Ready** | **106 MCQs** | Unit V & Unit VI |
-| 4️⃣ | **04/11/2026** *(Tomorrow)* | 12:45 PM – 01:05 PM | **Cloud Infrastructure & Resource Management**| `IT5056` | ⏳ Pending | `subjects/cloud-infrastructure/` | - |
-| 5️⃣ | **04/11/2026** *(Tomorrow)* | 02:15 PM – 02:35 PM | **Software Testing** | `SE504` | ⏳ Pending | `subjects/software-testing/` | - |
-| 6️⃣ | **03/11/2026** | 9:45–10:05 AM & 10:30–10:50 AM | **Web Technology with .NET** | `IT5058` | 🟢 **Ready** | **465 MCQs** | Unit V & Unit VI |
-| 7️⃣ | **03/11/2026** | 01:30–01:50 PM & 02:15–02:35 PM | **Data Communication and Networking (DCN)** | `IT5052` | 🟢 **Ready** | **395 MCQs** | Unit IV, Unit V & Unit VI |
-| 8️⃣ | **03/11/2026** | 12:00 PM – 12:20 PM | **Design of Wearable and Smart Gadgets** | `DWG501` | ⏳ Pending | `subjects/wearable-gadgets/` | - |
+| Priority | Subject Name | Subject Code | Date / Term | Status | Question Bank | Units / Scope Covered |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| 1️⃣ | **Windows .NET (WPF)** | `MOB503` | **04/11/2026** *(Tomorrow)* | 🟢 **Ready** | **100 MCQs** | Unit V (Graphics, Templates, Animation) & Unit VI (Windows, Pages, Controls) |
+| 2️⃣ | **Information Security** | `IT5054` | **04/11/2026** *(Tomorrow)* | 🟢 **Ready** | **108 MCQs** | Unit V (Authentication, Biometrics, Passwords) & Unit VI (Firewalls, IDS, CAPTCHA) |
+| 3️⃣ | **Machine Learning** | `AI502` | **04/11/2026** *(Tomorrow)* | 🟢 **Ready** | **106 MCQs** | Unit V (Unsupervised Learning, Neural Nets) & Unit VI (Advanced ML, RL, GANs) |
+| 4️⃣ | **Introduction to Algorithms & Analysis (IAA)** | `CS163` | **Semester Core / SWAYAM** | 🟢 **Ready** | **130 MCQs** | Complete Week 0 to Week 12 Question Bank (noc26_cs163) |
+| 5️⃣ | **Web Technology with .NET** | `IT5058` | **03/11/2026** | 🟢 **Ready** | **465 MCQs** | Unit V (Controllers, Razor, Models) & Unit VI (Validation, Auth, APIs) |
+| 6️⃣ | **Data Communication and Networking (DCN)** | `IT5052` | **03/11/2026** | 🟢 **Ready** | **395 MCQs** | Unit IV (Network Layer), Unit V (Transport Layer), Unit VI (Application Layer) |
+| 7️⃣ | **Cloud Infrastructure & Resource Management**| `IT5056` | **04/11/2026** *(Tomorrow)* | ⏳ Pending | `subjects/cloud-infrastructure/` | - |
+| 8️⃣ | **Software Testing** | `SE504` | **04/11/2026** *(Tomorrow)* | ⏳ Pending | `subjects/software-testing/` | - |
+| 9️⃣ | **Design of Wearable and Smart Gadgets** | `DWG501` | **03/11/2026** | ⏳ Pending | `subjects/wearable-gadgets/` | - |
 
-**Total Active Verified Question Bank: 1,174 MCQs across 5 Core Subjects!**
+**Total Active Verified Question Bank: 1,304 MCQs across 6 Core Subjects!**
 
 ---
 
@@ -30,7 +31,7 @@ The homepage automatically prioritizes **tomorrow's examination subjects** (04/1
 
 ### 1. Subject-Isolated Practice Hub
 - **Home Choice Portal**: Choose any subject from the official timetable to enter its dedicated practice space.
-- **Strict Subject Isolation**: When a subject is chosen (e.g., DCN, Machine Learning, Information Security, Windows .NET, or Web .NET), only questions from that subject's curriculum are loaded.
+- **Strict Subject Isolation**: When a subject is chosen (e.g., IAA, DCN, Machine Learning, Information Security, Windows .NET, or Web .NET), only questions from that subject's curriculum are loaded.
 - **Fallback Status Screen**: Clear exam date/time details and folder guidance for pending subjects.
 
 ### 2. Dual Assessment Engines
@@ -75,7 +76,12 @@ mcqs-practice/
 ├── questions.js / questions.json                     # Root questions database
 ├── generate_all_pdfs.py                              # ReportLab multi-subject PDF generator
 ├── README.md                                         # Project documentation
+├── iaa/                                              # Source course materials
 └── subjects/                                         # Isolated subject directories
+    ├── iaa/                                          # CS163 - Introduction to Algorithms & Analysis (NEW)
+    │   ├── CS163_IAA_Weeks_0_to_12_MCQ_Question_Bank.pdf # Complete 130 MCQs Printable PDF
+    │   ├── questions.js
+    │   └── questions.json
     ├── windows-dotnet/                               # MOB503 - Windows .NET (WPF) [TOMORROW]
     │   ├── MOB503_Windows_DotNet_Units_V_VI_MCQ_Question_Bank.pdf # Downloadable printable PDF (100 MCQs)
     │   ├── questions.js
@@ -111,6 +117,6 @@ Then navigate to `http://localhost:8000`.
 To push updates to GitHub Pages:
 ```bash
 git add .
-git commit -m "feat: prioritize tomorrow exam subjects on homepage with quiz priority"
+git commit -m "feat: integrate IAA subject with 130 MCQs, printable PDF & updated portal"
 git push origin main
 ```
