@@ -673,7 +673,7 @@ function loadQuestion(idx) {
   currentTopicTag.textContent = q.topic || q.unit;
   currentQidTag.textContent = `Orig #Q${q.id}`;
   questionText.style.whiteSpace = 'pre-line';
-  questionText.textContent = q.question;
+  questionText.innerHTML = formatMathHtml(q.question);
 
   // Render diagram/image if present
   let qImgEl = document.getElementById('question-diagram-img');
@@ -727,11 +727,15 @@ function loadQuestion(idx) {
 
 function formatMathHtml(str) {
   let s = escapeHtml(str);
-  // Render ceiling/floor fractions: ⌈i ÷ 2⌉ or ⌊i ÷ 2⌋
-  s = s.replace(/⌈([^⌉]+?)\s*[÷\/]\s*([^⌉]+?)⌉/g, '<span class="ceil-floor">⌈<span class="frac"><span class="frac-num">$1</span><span class="frac-den">$2</span></span>⌉</span>');
-  s = s.replace(/⌊([^⌋]+?)\s*[÷\/]\s*([^⌋]+?)⌋/g, '<span class="ceil-floor">⌊<span class="frac"><span class="frac-num">$1</span><span class="frac-den">$2</span></span>⌋</span>');
-  // Render parenthesized fractions like (i + 1) ÷ 2
-  s = s.replace(/\(([^)]+?)\)\s*[÷\/]\s*(\d+|[a-zA-Z]+)/g, '<span class="frac"><span class="frac-num">$1</span><span class="frac-den">$2</span></span>');
+  const frac = (n, d) => `<span class="frac"><span class="frac-num">${n}</span><span class="frac-den">${d}</span></span>`;
+  // 1. Ceiling/floor fractions: ⌈i ÷ 2⌉ or ⌊i ÷ 2⌋
+  s = s.replace(/⌈([^⌉]+?)\s*[÷\/]\s*([^⌉]+?)⌉/g, (_, n, d) => `<span class="ceil-floor">⌈${frac(n, d)}⌉</span>`);
+  s = s.replace(/⌊([^⌋]+?)\s*[÷\/]\s*([^⌋]+?)⌋/g, (_, n, d) => `<span class="ceil-floor">⌊${frac(n, d)}⌋</span>`);
+  // 2. Numerator with parentheses or absolute value over denominator: e.g. (n + 1) / 3, n(n-1)/2, 1 / (|i - j| + 1)
+  s = s.replace(/([a-zA-Z0-9]*\([^)]+?\))\s*[÷\/]\s*(\([^)]+?\)|[a-zA-Z0-9³²ⁿ]+)/g, (_, n, d) => frac(n, d));
+  s = s.replace(/([a-zA-Z0-9]+)\s*[÷\/]\s*(\([^)]+?\)|\|[^|]+?\|)/g, (_, n, d) => frac(n, d));
+  // 3. Simple algebraic/numeric fractions (e.g. 1/2, 13/27, n/3, 7n/10, 2n / 3), avoiding dates (dd/mm/yyyy)
+  s = s.replace(/(?<![\/\d])(\d*[a-zA-Z]|\d{1,2})\s*[÷\/]\s*(\d{1,2}|[a-zA-Z])(?![\/\d])/g, (_, n, d) => frac(n, d));
   return s;
 }
 
