@@ -725,6 +725,16 @@ function loadQuestion(idx) {
   }
 }
 
+function formatMathHtml(str) {
+  let s = escapeHtml(str);
+  // Render ceiling/floor fractions: ⌈i ÷ 2⌉ or ⌊i ÷ 2⌋
+  s = s.replace(/⌈([^⌉]+?)\s*[÷\/]\s*([^⌉]+?)⌉/g, '<span class="ceil-floor">⌈<span class="frac"><span class="frac-num">$1</span><span class="frac-den">$2</span></span>⌉</span>');
+  s = s.replace(/⌊([^⌋]+?)\s*[÷\/]\s*([^⌋]+?)⌋/g, '<span class="ceil-floor">⌊<span class="frac"><span class="frac-num">$1</span><span class="frac-den">$2</span></span>⌋</span>');
+  // Render parenthesized fractions like (i + 1) ÷ 2
+  s = s.replace(/\(([^)]+?)\)\s*[÷\/]\s*(\d+|[a-zA-Z]+)/g, '<span class="frac"><span class="frac-num">$1</span><span class="frac-den">$2</span></span>');
+  return s;
+}
+
 function renderOptions(q) {
   optionsList.innerHTML = '';
   const selectedText = userAnswers[currentIndex];
@@ -752,7 +762,7 @@ function renderOptions(q) {
 
     optEl.innerHTML = `
       <div class="option-letter">${opt.letter}</div>
-      <div class="option-text">${escapeHtml(opt.text)}</div>
+      <div class="option-text">${formatMathHtml(opt.text)}</div>
     `;
 
     optEl.addEventListener('click', () => {
