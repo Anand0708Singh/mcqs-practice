@@ -1122,11 +1122,11 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "⌈i/2⌉"
+        "text": "⌈i ÷ 2⌉"
       },
       {
         "letter": "B",
-        "text": "⌊i/2⌋"
+        "text": "⌊i ÷ 2⌋"
       },
       {
         "letter": "C",
@@ -1134,10 +1134,10 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": "(i+1)/2"
+        "text": "(i + 1) ÷ 2"
       }
     ],
-    "correct_text": "⌊i/2⌋",
+    "correct_text": "⌊i ÷ 2⌋",
     "explanation": "In a 1-indexed binary heap array, the left and right children of a node at index are located at indices and , respectively. Taking the integer floor maps both and back to their parent index .",
     "difficulty": "Hard"
   },
