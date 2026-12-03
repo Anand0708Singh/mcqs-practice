@@ -218,7 +218,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 0: Prerequisites & Mathematical Foundations",
     "topic": "Assignment 0 - Q8",
-    "question": "Evaluate the following expression using operator precedence:",
+    "question": "Evaluate the following expression using operator precedence: 2 + 3 × 4 − 5",
     "options": [
       {
         "letter": "A",
@@ -312,7 +312,7 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "For every constants c₁ and c₂, there is an n₀ such that for all n ≥ n₀ we have c₁g(n) ≤ f(n) ≤ c₂g(n)."
+        "text": "For every constants c₁ > 0 and c₂ > 0, there is an n₀ such that for all n ≥ n₀ we have c₁g(n) ≤ f(n) ≤ c₂g(n)."
       },
       {
         "letter": "B",
@@ -320,7 +320,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": "There is some c and some n₀ such that for all n ≥ n₀ we have f(n) ≤ c·g(n)."
+        "text": "There is some c > 0 and some n₀ such that for all n ≥ n₀ we have f(n) ≤ c·g(n)."
       },
       {
         "letter": "D",
@@ -346,18 +346,18 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Insertion Sort requires extra space."
+        "text": "Insertion Sort requires O(n) extra space."
       },
       {
         "letter": "C",
-        "text": "Merge Sort has worst-case complexity."
+        "text": "Merge Sort has O(n log n) worst-case complexity."
       },
       {
         "letter": "D",
-        "text": "Insertion Sort has best-case complexity."
+        "text": "Insertion Sort has O(n log n) best-case complexity."
       }
     ],
-    "correct_text": "Merge Sort has worst-case complexity.",
+    "correct_text": "Merge Sort has O(n log n) worst-case complexity.",
     "explanation": "Standard Merge Sort requires auxiliary space (so it is not in-place",
     "difficulty": "Easy"
   },
@@ -398,7 +398,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 1: Asymptotic Notations & Sorting Foundations",
     "topic": "Assignment 1 - Q4",
-    "question": "What will be the number of passes to sort the elements using insertion sort?",
+    "question": "What will be the number of passes to sort the elements using insertion sort? 14, 12, 16, 6, 3, 10, 1",
     "options": [
       {
         "letter": "A",
@@ -428,26 +428,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 1: Asymptotic Notations & Sorting Foundations",
     "topic": "Assignment 1 - Q5",
-    "question": "How many levels are present in the recursion tree of Merge Sort for an array of size n?",
+    "question": "How many levels are present in the recursion tree of Merge Sort?",
     "options": [
       {
         "letter": "A",
-        "text": "log₂(n) + 1"
-      },
-      {
-        "letter": "B",
         "text": "n"
       },
       {
+        "letter": "B",
+        "text": "log₂ n"
+      },
+      {
         "letter": "C",
-        "text": "n log₂(n)"
+        "text": "√n"
       },
       {
         "letter": "D",
-        "text": "2ⁿ"
+        "text": "n log n"
       }
     ],
-    "correct_text": "log₂(n) + 1",
+    "correct_text": "log₂ n",
     "explanation": "In Merge Sort, the array of size is repeatedly divided into two halves at each recursive step until subarrays of size are reached, resulting in levels of division.",
     "difficulty": "Easy"
   },
@@ -462,22 +462,22 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "T(n) = T(n-1) + O(1)"
+        "text": "T(n) = T(n - 1) + O(1)"
       },
       {
         "letter": "B",
-        "text": "T(n) = T(n-1) + O(n)"
-      },
-      {
-        "letter": "C",
         "text": "T(n) = 2T(n/2) + O(n)"
       },
       {
+        "letter": "C",
+        "text": "T(n) = T(n - 1) + T(n - 2) + o(1)"
+      },
+      {
         "letter": "D",
-        "text": "T(n) = T(n/2) + O(1)"
+        "text": "T(n) = T(n/2) + O(n)"
       }
     ],
-    "correct_text": "T(n) = T(n-1) + O(1)",
+    "correct_text": "T(n) = T(n - 1) + O(1)",
     "explanation": "When the array is already sorted, each new element only needs a single comparison with its immediate predecessor before stopping, taking time per step and reducing the problem size by 1, which gives and solves to .",
     "difficulty": "Medium"
   },
@@ -488,7 +488,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 1: Asymptotic Notations & Sorting Foundations",
     "topic": "Assignment 1 - Q7",
-    "question": "For which exponents is ?",
+    "question": "For which exponents x is √n⁵ + log n⁵ + 10n³ = Θ(nˣ)?",
     "options": [
       {
         "letter": "A",
@@ -578,26 +578,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 1: Asymptotic Notations & Sorting Foundations",
     "topic": "Assignment 1 - Q10",
-    "question": "A Divide and Conquer algorithm splits a problem of size n into 9 subproblems of size n/3 and does O(n²) work to combine the solutions. What is the time complexity?",
+    "question": "A Divide and Conquer algorithm splits a problem of size n into 9 sub-problems of size n/3 and does O(n²) work to combine the solutions. What is the time complexity?",
     "options": [
       {
         "letter": "A",
-        "text": "Θ(n² log n)"
+        "text": "O(n²)"
       },
       {
         "letter": "B",
-        "text": "Θ(n²)"
+        "text": "O(n log n)"
       },
       {
         "letter": "C",
-        "text": "Θ(n³)"
+        "text": "O(n² log n)"
       },
       {
         "letter": "D",
-        "text": "Θ(n log n)"
+        "text": "O(n log log n)"
       }
     ],
-    "correct_text": "Θ(n² log n)",
+    "correct_text": "O(n² log n)",
     "explanation": "The recurrence relation is . Using the Master Theorem with , , and , we compare with . Since both match (Case 2",
     "difficulty": "Medium"
   },
@@ -608,26 +608,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q1",
-    "question": "Using Master method, a tight asymptotic bound for the recurrence T(n) = 7T(n/2) + Θ(n²) is:",
+    "question": "Using Master method, a tight asymptotic bound for the recurrence T(n) = √2 T(n/2) + log n",
     "options": [
       {
         "letter": "A",
-        "text": "Θ(n²)"
+        "text": "T(n) = log n"
       },
       {
         "letter": "B",
-        "text": "Θ(n^(log₂ 7)) ≈ Θ(n^2.81)"
+        "text": "T(n) = Θ(√n)"
       },
       {
         "letter": "C",
-        "text": "Θ(n² log n)"
+        "text": "T(n) = √n log n"
       },
       {
         "letter": "D",
-        "text": "Θ(n³)"
+        "text": "√n log n"
       }
     ],
-    "correct_text": "Θ(n^(log₂ 7)) ≈ Θ(n^2.81)",
+    "correct_text": "T(n) = Θ(√n)",
     "explanation": "Here and , so . Since for , Case 1 of the Master Theorem applies, giving .",
     "difficulty": "Medium"
   },
@@ -642,22 +642,22 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "O(log n)"
+        "text": "Θ(n)"
       },
       {
         "letter": "B",
-        "text": "O(n)"
+        "text": "Θ(n²)"
       },
       {
         "letter": "C",
-        "text": "O(n log n)"
+        "text": "Θ(log n)"
       },
       {
         "letter": "D",
-        "text": "O(2ⁿ)"
+        "text": "Θ(n!)"
       }
     ],
-    "correct_text": "O(log n)",
+    "correct_text": "Θ(log n)",
     "explanation": "Using matrix exponentiation, . Computing the -th power of a matrix via repeated squaring (Divide and Conquer",
     "difficulty": "Medium"
   },
@@ -668,26 +668,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q3",
-    "question": "Find the pivot element from the given input [14, 12, 16, 6, 3, 10, 1] using median-of-three partitioning method.",
+    "question": "Find the pivot element from the given input using median-of-three partitioning method. 4, 2, 3, 1, 5, 8, 0, 6, 9, 7.",
     "options": [
       {
         "letter": "A",
-        "text": "6"
-      },
-      {
-        "letter": "B",
-        "text": "14"
-      },
-      {
-        "letter": "C",
         "text": "1"
       },
       {
+        "letter": "B",
+        "text": "5"
+      },
+      {
+        "letter": "C",
+        "text": "4"
+      },
+      {
         "letter": "D",
-        "text": "10"
+        "text": "9"
       }
     ],
-    "correct_text": "6",
+    "correct_text": "5",
     "explanation": "There are elements (indices to",
     "difficulty": "Medium"
   },
@@ -732,11 +732,11 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "and"
+        "text": "[6, 10, 9, 2, 5, 3, 13, 7, 4]"
       },
       {
         "letter": "B",
-        "text": ", no single element satisfies this condition—for example, 10 appears near the left while smaller elements like 2, 5, 3 appear to its right, and 7 or 4 at the far right are smaller than elements to their left—so neither list can be the result of a valid first partition.)"
+        "text": "[4, 6, 10, 9, 2, 5, 3, 13, 7]"
       },
       {
         "letter": "C",
@@ -788,7 +788,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q7",
-    "question": "In Strassen's matrix multiplication of order , consider the following statements: Statement 1: Number of matrix multiplication of order is reduced to 7 Statement 2: The time-complexity is Statement 3: It uses divide and conquer technique",
+    "question": "In Strassen’s matrix multiplication of order n, consider the following statements Statement 1: Number of matrix multiplication of order n/2 is reduced to 7 Statement 2: The time-complexity is Θ(n^2.61) Statement 3: It uses divide and conquer technique",
     "options": [
       {
         "letter": "A",
@@ -796,15 +796,15 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "All the statements are correct."
-      },
-      {
-        "letter": "C",
         "text": "Statement 1 and Statement 3 both are correct."
       },
       {
+        "letter": "C",
+        "text": "Statement 2 and Statement 3 both are correct."
+      },
+      {
         "letter": "D",
-        "text": "Statement 2 and Statement 3 both are incorrect."
+        "text": "All the statements are correct."
       }
     ],
     "correct_text": "Statement 1 and Statement 3 both are correct.",
@@ -818,7 +818,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q8",
-    "question": "The master method can be applied to the recurrence The above statement is ......",
+    "question": "The master method can be applied to the recurrence T(n) = 2ⁿ T(n/4) + nⁿ The above statement is ......",
     "options": [
       {
         "letter": "A",
@@ -878,23 +878,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q10",
-    "question": "Consider the statements Statement 1: The worst case time-complexity of Quick sort is Statement 2: The space complexity of Merge sort is Statement 3: The Quick sort and Merge sort both use Divide and Conquer technique",
+    "question": "Consider the statements Statement 1: The worst case time-complexity of Quick sort is O(n²) Statement 2: The space complexity of Merge sort is O(n) Statement 3: The Quick sort and Merge sort both use Divide and Conquer technique",
     "options": [
       {
         "letter": "A",
-        "text": "All the statements are true"
+        "text": "Only Statement 1 is true"
       },
       {
         "letter": "B",
-        "text": "Only Statement 1 and Statement 2 are correct"
+        "text": "Only Statement 2 is true"
       },
       {
         "letter": "C",
-        "text": "Only Statement 2 and Statement 3 are incorrect"
+        "text": "Only Statement 3 is true"
       },
       {
         "letter": "D",
-        "text": "Only Statement 1 and Statement 3 are correct"
+        "text": "All the statements are true"
       }
     ],
     "correct_text": "All the statements are true",
@@ -908,26 +908,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 3: Randomized Algorithms & Heap Data Structure",
     "topic": "Assignment 3 - Q1",
-    "question": "Suppose we are sorting an array of n elements in randomized quick sort. What is the probability that the first chosen random pivot results in a split where both the left and right sub-arrays have a size of at least n/3? (Assume n is a multiple of 3)",
+    "question": "Suppose we are sorting an array of n elements in randomized quick sort. What is the probability that the first chosen random pivot results in a split where both the left and right sub-arrays have a size of at least n/4? (Assume n is multiple of 3)",
     "options": [
       {
         "letter": "A",
-        "text": "2/3"
+        "text": "1/4"
       },
       {
         "letter": "B",
-        "text": "1/3"
-      },
-      {
-        "letter": "C",
         "text": "1/2"
       },
       {
+        "letter": "C",
+        "text": "3/4"
+      },
+      {
         "letter": "D",
-        "text": "1/6"
+        "text": "1 - 1/n"
       }
     ],
-    "correct_text": "1/3",
+    "correct_text": "1/2",
     "explanation": "For both sub-arrays to have size at least , the chosen pivot must fall outside the smallest elements and outside the largest elements—meaning it must land within the middle elements. Since the pivot is chosen uniformly at random from elements, the probability is .",
     "difficulty": "Medium"
   },
@@ -938,7 +938,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 3: Randomized Algorithms & Heap Data Structure",
     "topic": "Assignment 3 - Q2",
-    "question": "Assume that a quicksort algorithm in the worst case takes 15 seconds for an input of size 2026. Which of the following most closely approximates the maximum input size of a n 4 n n 4 1 2 1 4 3 1 − n 1 4 n 4 n 4 n n − −4n =4n 2n n =nn/2 21 problem that can be solved in 1 minutes?",
+    "question": "Assume that a quicksort algorithm in the worst case takes 15 seconds for an input of size 2026. Which of the following most closely approximates the maximum input size of a problem that can be solved in 1 minutes?",
     "options": [
       {
         "letter": "A",
@@ -968,23 +968,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 3: Randomized Algorithms & Heap Data Structure",
     "topic": "Assignment 3 - Q3",
-    "question": "What is the probability that in a Median-of-Three randomized quick sort the selected pivot falls within the middle third of the sorted array of distinct elements?",
+    "question": "What is the probability that in a Median-of-Three randomized quick sort the selected pivots falls within the middle third of the sorted array of n distinct elements?",
     "options": [
       {
         "letter": "A",
-        "text": "13/27"
-      },
-      {
-        "letter": "B",
         "text": "1/3"
       },
       {
+        "letter": "B",
+        "text": "7/27"
+      },
+      {
         "letter": "C",
-        "text": "2/3"
+        "text": "14/27"
       },
       {
         "letter": "D",
-        "text": "1/9"
+        "text": "13/27"
       }
     ],
     "correct_text": "13/27",
@@ -1028,7 +1028,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 3: Randomized Algorithms & Heap Data Structure",
     "topic": "Assignment 3 - Q5",
-    "question": "Which of the following option is correct? Statement 1: In a binary max heap containing numbers, the smallest element can be found in time . Statement 2: Any decision tree that can sort elements must have height .",
+    "question": "Which of the following option is correct? Statement 1: In a binary max heap containing n numbers, the smallest element can be found in time O(n). Statement 2: Any decision tree that can sort n elements must have height Ω(log n).",
     "options": [
       {
         "letter": "A",
@@ -1040,11 +1040,11 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": "Statement 1 and Statement 2 both are correct."
+        "text": "Both Statement 1 and Statement 2 are correct."
       },
       {
         "letter": "D",
-        "text": "Statement 1 and Statement 2 both are incorrect."
+        "text": "Neither Statement 1 nor Statement 2 is correct."
       }
     ],
     "correct_text": "Only Statement 1 is correct.",
@@ -1088,19 +1088,19 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 3: Randomized Algorithms & Heap Data Structure",
     "topic": "Assignment 3 - Q7",
-    "question": "What is the expected auxiliary space complexity of randomized quick sort?",
+    "question": "What is the auxiliary space complexity of randomized quick sort?",
     "options": [
       {
         "letter": "A",
-        "text": "O(log n)"
-      },
-      {
-        "letter": "B",
         "text": "O(1)"
       },
       {
-        "letter": "C",
+        "letter": "B",
         "text": "O(n)"
+      },
+      {
+        "letter": "C",
+        "text": "O(log n)"
       },
       {
         "letter": "D",
@@ -1118,23 +1118,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 3: Randomized Algorithms & Heap Data Structure",
     "topic": "Assignment 3 - Q8",
-    "question": "Consider any array representation of an n-element binary heap where the elements are stored from index 1 to index n of the array. For the element stored at index i of the array (i > 1), the index of the parent node is:",
+    "question": "Consider any array representation of an n element binary heap where the elements are stored from index 1 to index n of the array. For the element stored at index i of the array (i ≤ n), the index of the parent node is",
     "options": [
       {
         "letter": "A",
-        "text": "⌊i/2⌋"
-      },
-      {
-        "letter": "B",
         "text": "⌈i/2⌉"
       },
       {
+        "letter": "B",
+        "text": "⌊i/2⌋"
+      },
+      {
         "letter": "C",
-        "text": "2i"
+        "text": "i - 1"
       },
       {
         "letter": "D",
-        "text": "i - 1"
+        "text": "(i+1)/2"
       }
     ],
     "correct_text": "⌊i/2⌋",
@@ -1164,10 +1164,10 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": "is incorrect.)"
+        "text": "It cannot have a time complexity of Θ(n²) in any case."
       }
     ],
-    "correct_text": "is incorrect.)",
+    "correct_text": "It cannot have a time complexity of Θ(n²) in any case.",
     "explanation": "Even with random pivot selection, there is still a non-zero probability that the randomly chosen pivot happens to be the smallest or largest element at every recursive step, which results in a worst-case time complexity of . Therefore, statement (d",
     "difficulty": "Hard"
   },
@@ -1182,7 +1182,7 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "The last node n 1 n i i ≤n ⌈ ⌉2i ⌊ ⌋2i i − 1 2 i+1 p 2p 2p + 1 ⌊i/2⌋ 2p 2p + 1 p Θ(n )2 Θ(n )2"
+        "text": "The last node"
       },
       {
         "letter": "B",
@@ -1208,26 +1208,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 4: Sorting in Linear Time & Order Statistics",
     "topic": "Assignment 4 - Q1",
-    "question": "Which of the following sorting algorithms is NOT a comparison-based sorting algorithm?",
+    "question": "The lower bound of Ω(n log n) for sorting applies only to:",
     "options": [
       {
         "letter": "A",
-        "text": "Counting Sort"
+        "text": "All sorting algorithms"
       },
       {
         "letter": "B",
-        "text": "Merge Sort"
+        "text": "Comparison-based sorting algorithms"
       },
       {
         "letter": "C",
-        "text": "Quick Sort"
+        "text": "Linear-time sorting algorithms"
       },
       {
         "letter": "D",
-        "text": "Heap Sort"
+        "text": "Stable sorting algorithms"
       }
     ],
-    "correct_text": "Counting Sort",
+    "correct_text": "Comparison-based sorting algorithms",
     "explanation": "Counting Sort is a non-comparison-based integer sorting algorithm that runs in O(n + k) linear time, whereas Merge Sort, Quick Sort, and Heap Sort are comparison-based.",
     "difficulty": "Medium"
   },
@@ -1328,7 +1328,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 4: Sorting in Linear Time & Order Statistics",
     "topic": "Assignment 4 - Q5",
-    "question": "What is the -th order statistic of a set of elements?",
+    "question": "What is the n-th order statistic of a set of n elements?",
     "options": [
       {
         "letter": "A",
@@ -1362,7 +1362,7 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "O(n)"
+        "text": "O(n²)"
       },
       {
         "letter": "B",
@@ -1370,7 +1370,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": "O(n²)"
+        "text": "O(n)"
       },
       {
         "letter": "D",
@@ -1392,7 +1392,7 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "O(n²)"
+        "text": "O(n)"
       },
       {
         "letter": "B",
@@ -1400,11 +1400,11 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": "O(n + k)"
+        "text": "O(n²)"
       },
       {
         "letter": "D",
-        "text": "O(n)"
+        "text": "O(log n)"
       }
     ],
     "correct_text": "O(n²)",
@@ -1426,7 +1426,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Recursive O(n )2 O(n logn) O(n) O(logn) +5n =107n <109n n cn + cn +109 cn +( 109 )2 … 10cn =O(n) O(n) O(n logn) O(n )2 O(logn) n O(n )2"
+        "text": "Recursive"
       },
       {
         "letter": "C",
@@ -1448,23 +1448,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 4: Sorting in Linear Time & Order Statistics",
     "topic": "Assignment 4 - Q9",
-    "question": "Sort the following list using the radix sort algorithm What is the output of the algorithm after second pass?",
+    "question": "Sort the following list using the radix sort algorithm: 329, 467, 839, 436, 720, 355, 657. What is the output of the algorithm after second pass?",
     "options": [
       {
         "letter": "A",
-        "text": "329, 355, 436, 457, 839, 720, 657"
+        "text": "720, 355, 436, 467, 657, 329, 839"
       },
       {
         "letter": "B",
-        "text": "355, 329, 436, 457, 839, 720, 657"
+        "text": "720, 329, 436, 839, 355, 657, 467"
       },
       {
         "letter": "C",
-        "text": "720, 329, 436, 839, 355, 467, 657"
+        "text": "329, 355, 436, 467, 657, 720, 839"
       },
       {
         "letter": "D",
-        "text": "720, 329, 436, 839, 355, 657, 467"
+        "text": "720, 436, 329, 839, 355, 657, 467"
       }
     ],
     "correct_text": "720, 329, 436, 839, 355, 657, 467",
@@ -1478,23 +1478,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 4: Sorting in Linear Time & Order Statistics",
     "topic": "Assignment 4 - Q10",
-    "question": "Which of the following is the best running time to sort n integers using Counting Sort in the range 1 to n²?",
+    "question": "Which of the following is the best running time to sort n integers using count sort in the range 1 to n² - 1",
     "options": [
       {
         "letter": "A",
-        "text": "O(n log n)"
+        "text": "O(log(n))"
       },
       {
         "letter": "B",
-        "text": "O(n²)"
-      },
-      {
-        "letter": "C",
         "text": "O(n)"
       },
       {
+        "letter": "C",
+        "text": "O(n log(n))"
+      },
+      {
         "letter": "D",
-        "text": "O(log n)"
+        "text": "O(n²)"
       }
     ],
     "correct_text": "O(n²)",
@@ -1508,26 +1508,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 5: Hash Tables & Universal Hashing",
     "topic": "Assignment 5 - Q1",
-    "question": "Given the input (4356, 1332, 1480, 9621, 1989, 6175, 6173, 4194) and the hash function h(k) = k mod 10. Which of the following statements is true?",
+    "question": "Given the following input (4356, 1332, 1480, 9621, 1989, 6175, 6173, 4194) and the hash function x mod 10. Which of the following statements are true? (I) 9621, 1989, 4194 hash to the same value. (II) 6175, 6173 hash to the same value. (III) All elements hash to the same value. (IV) Each element hashes to a different value.",
     "options": [
       {
         "letter": "A",
-        "text": "4356 and 1332 hash to the same value"
+        "text": "I only"
       },
       {
         "letter": "B",
-        "text": "1480 and 1989 hash to the same value"
+        "text": "III only"
       },
       {
         "letter": "C",
-        "text": "All elements hash to the same value"
+        "text": "I and II only"
       },
       {
         "letter": "D",
-        "text": "Each element hashes to a different value"
+        "text": "IV only"
       }
     ],
-    "correct_text": "Each element hashes to a different value",
+    "correct_text": "IV only",
     "explanation": "Computing extracts the last digit of each number: 6, 2, 0, 1, 9, 5, 3, 4. Since all 8 remainders are completely distinct, each element hashes to a different value—making only statement (IV",
     "difficulty": "Medium"
   },
@@ -1568,7 +1568,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 5: Hash Tables & Universal Hashing",
     "topic": "Assignment 5 - Q3",
-    "question": "Insert the characters of the string K R P C S N Y T J M into a hash table of size using the hash function If linear probing is used to resolve collisions, then the following insertion causes collision",
+    "question": "Insert the characters of the string K R P C S N Y T J M into a hash table of size 10 using the hash function h(x) = (ord(x) − ord(A) + 1) mod 10. If linear probing is used to resolve collisions, then the following insertion causes collision",
     "options": [
       {
         "letter": "A",
@@ -1576,7 +1576,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Insertion of M, P both cause collision O(1) 10 h(x) = (ord(x) − ord(A) + 1) mod 10"
+        "text": "Insertion of M, P both cause collision"
       },
       {
         "letter": "C",
@@ -1598,26 +1598,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 5: Hash Tables & Universal Hashing",
     "topic": "Assignment 5 - Q4",
-    "question": "Consider a hash table with m slots. Collisions are resolved using chaining. Assuming simple uniform hashing, what is the probability that the first k slots are unfilled after the first n insertions?",
+    "question": "Consider a hash table with 100 slots. Collisions are resolved using chaining. Assuming simple uniform hashing, what is the probability that the first 5 slots are unfilled after the first 3 insertions?",
     "options": [
       {
         "letter": "A",
-        "text": "((m - k) / m)ⁿ"
+        "text": "(95 × 95 × 95)/100³"
       },
       {
         "letter": "B",
-        "text": "(k / m)ⁿ"
+        "text": "(99 × 98 × 97 × 96 × 95)/100⁵"
       },
       {
         "letter": "C",
-        "text": "1 - (k / m)ⁿ"
+        "text": "(95 × 94 × 93)/100³"
       },
       {
         "letter": "D",
-        "text": "(1 / m)ⁿ"
+        "text": "(95 × 94 × 93)/(3! × 100³)"
       }
     ],
-    "correct_text": "((m - k) / m)ⁿ",
+    "correct_text": "(95 × 95 × 95)/100³",
     "explanation": "Under simple uniform hashing, each key hashes independently and uniformly into any of the slots, and chaining allows multiple keys to land in the same slot without ord(x",
     "difficulty": "Medium"
   },
@@ -1628,7 +1628,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 5: Hash Tables & Universal Hashing",
     "topic": "Assignment 5 - Q5",
-    "question": "What is the average retrieval time when n keys hash to the same slot using chaining?",
+    "question": "What is the average retrieval time when n keys hash to the same slot?",
     "options": [
       {
         "letter": "A",
@@ -1636,15 +1636,15 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Θ(1)"
+        "text": "Θ(n²)"
       },
       {
         "letter": "C",
-        "text": "Θ(log n)"
+        "text": "Θ(n log n)"
       },
       {
         "letter": "D",
-        "text": "Θ(n²)"
+        "text": "O(n²)"
       }
     ],
     "correct_text": "Θ(n)",
@@ -1662,22 +1662,22 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "h(i) = (11i²) mod 10"
+        "text": "h(i) = 3i² mod 10"
       },
       {
         "letter": "B",
-        "text": "h(i) = (12i) mod 10"
+        "text": "h(i) = 7i³ mod 10"
       },
       {
         "letter": "C",
-        "text": "h(i) = i² mod 10"
+        "text": "h(i) = (11 · i² + 2) mod 10"
       },
       {
         "letter": "D",
-        "text": "h(i) = (5i) mod 10"
+        "text": "h(i) = (4 · i) mod 10"
       }
     ],
-    "correct_text": "h(i) = (11i²) mod 10",
+    "correct_text": "h(i) = 7i³ mod 10",
     "explanation": "For a hash function to distribute keys uniformly across all buckets ( –",
     "difficulty": "Hard"
   },
@@ -1688,7 +1688,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 5: Hash Tables & Universal Hashing",
     "topic": "Assignment 5 - Q7",
-    "question": "Given an open-addressed hash table with load factor , the expected number of probes in an unsuccessful search is at most . The above statement is ........",
+    "question": "Given an open-addressed hash table with load factor α = n/m ≤ 1, the expected number of probes in an unsuccessful search is at most 1/(1+α). The above statement is ........",
     "options": [
       {
         "letter": "A",
@@ -1748,7 +1748,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 5: Hash Tables & Universal Hashing",
     "topic": "Assignment 5 - Q9",
-    "question": "The number of ways in which the numbers can be inserted in an empty binary search tree, such that the resulting tree has height , is....... (Note: The height of a tree with a single node is .)",
+    "question": "The number of ways in which the numbers 1, 2, 3, 4, 5, 6, 7, 8 can be inserted in an empty binary search tree, such that the resulting tree has height 7, is....... (Note: The height of a tree with a single node is 0.)",
     "options": [
       {
         "letter": "A",
@@ -1794,10 +1794,10 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": "is false.) 1, 2, 3, 4, 5, 6, 7, 8 7 0 n = 8 n − 1 = 7 n − 1 = 7 2 1 2 =n−1 2 =8−1 2 =7 128 O(logn) O(n)"
+        "text": "Both quick sort and binary tree are in place sorting algorithms."
       }
     ],
-    "correct_text": "is false.) 1, 2, 3, 4, 5, 6, 7, 8 7 0 n = 8 n − 1 = 7 n − 1 = 7 2 1 2 =n−1 2 =8−1 2 =7 128 O(logn) O(n)",
+    "correct_text": "Both quick sort and binary tree are in place sorting algorithms.",
     "explanation": "While standard Quick Sort is an in-place sorting algorithm requiring only auxiliary stack space, Binary Tree Sort constructs an explicit Binary Search Tree using extra memory for nodes and pointers—making it not an in-place sorting algorithm. Therefore, statement (d",
     "difficulty": "Hard"
   },
@@ -1808,7 +1808,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 6: Binary Search Trees & Red-Black Trees",
     "topic": "Assignment 6 - Q1",
-    "question": "What is the expected number of leaves in a BST built from a random permutation of n distinct keys?",
+    "question": "What is the expected number of leaves in a BST built from a random permutation of n(≥ 2) distinct keys?",
     "options": [
       {
         "letter": "A",
@@ -1820,11 +1820,11 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": "log₂(n)"
+        "text": "log n"
       },
       {
         "letter": "D",
-        "text": "n - 1"
+        "text": "2n / 3"
       }
     ],
     "correct_text": "(n + 1) / 3",
@@ -1838,26 +1838,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 6: Binary Search Trees & Red-Black Trees",
     "topic": "Assignment 6 - Q2",
-    "question": "A permutation of {1, 2, ..., n} is chosen uniformly at random and inserted sequentially into an initially empty Binary Search Tree. For any two distinct nodes i < j, what is the probability that node i will be an ancestor of node j?",
+    "question": "A permutation π of {1, 2, ..., n} is chosen uniformly at random and inserted sequentially in to an initially empty Binary Search Tree. For any two distinct nodes i, j ∈ {1, 2, ..., n} with i ≠ j what is the probability that the node i will be an ancestor of node j?",
     "options": [
       {
         "letter": "A",
-        "text": "1 / (j - i + 1)"
+        "text": "1 / |i - j|"
       },
       {
         "letter": "B",
-        "text": "1 / n"
+        "text": "1 / (|i - j| + 1)"
       },
       {
         "letter": "C",
-        "text": "2 / (j - i + 1)"
+        "text": "2 / (|i - j| + 1)"
       },
       {
         "letter": "D",
-        "text": "1 / (j - i)"
+        "text": "1 / n"
       }
     ],
-    "correct_text": "1 / (j - i + 1)",
+    "correct_text": "1 / (|i - j| + 1)",
     "explanation": "Consider the contiguous sorted range of keys between and , inclusive: . This subset contains elements. In a Binary Search Tree built from a random permutation, node becomes an ancestor of node if and only if is the very first element among these keys to be inserted into the tree (if any key strictly between and is inserted first, and are separated into different subtrees; if is inserted first, becomes an ancestor of",
     "difficulty": "Medium"
   },
@@ -1876,7 +1876,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Diffusion Process π {1, 2, … ,n} i,j ∈ {1, 2, … ,n} i =j i j ∣i−j∣ 1 ∣i−j∣+1 1 ∣i−j∣+1 2 n 1 i j {min(i,j), … , max(i,j)} ∣i −j∣ + 1 i j i ∣i −j∣ + 1 i j i j j j i ∣i−j∣+1 1"
+        "text": "Diffusion Process"
       },
       {
         "letter": "C",
@@ -1898,7 +1898,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 6: Binary Search Trees & Red-Black Trees",
     "topic": "Assignment 6 - Q4",
-    "question": "Jensen's Inequality states that for any convex function f and a random variable X:",
+    "question": "Jensen's Inequality states that for any convex function f and a random variable X",
     "options": [
       {
         "letter": "A",
@@ -1914,7 +1914,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": "f(E[X]) = E[f(X)]"
+        "text": "f(E[X]) = E[f(X)] for all non-constant random variable X."
       }
     ],
     "correct_text": "f(E[X]) ≤ E[f(X)]",
@@ -1958,23 +1958,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 6: Binary Search Trees & Red-Black Trees",
     "topic": "Assignment 6 - Q6",
-    "question": "What is the worst-case time complexity of finding a node in a Red-Black tree with n nodes?",
+    "question": "What is the time complexity of finding a node in a Red-Black tree?",
     "options": [
       {
         "letter": "A",
-        "text": "O(log n)"
-      },
-      {
-        "letter": "B",
         "text": "O(n)"
       },
       {
+        "letter": "B",
+        "text": "O(log n)"
+      },
+      {
         "letter": "C",
-        "text": "O(1)"
+        "text": "O(n log n)"
       },
       {
         "letter": "D",
-        "text": "O(n log n)"
+        "text": "O(1)"
       }
     ],
     "correct_text": "O(log n)",
@@ -1988,26 +1988,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 6: Binary Search Trees & Red-Black Trees",
     "topic": "Assignment 6 - Q7",
-    "question": "What is the minimum number of internal nodes possible in a Red-Black tree of black-height h?",
+    "question": "What is the minimum number of internal nodes possible in a Red-Black tree of black-height k?",
     "options": [
       {
         "letter": "A",
-        "text": "2^h - 1"
+        "text": "2^k - 1"
       },
       {
         "letter": "B",
-        "text": "2^(h+1) - 1"
+        "text": "2^k + 1"
       },
       {
         "letter": "C",
-        "text": "h"
+        "text": "2^(2k) - 1"
       },
       {
         "letter": "D",
-        "text": "2^h"
+        "text": "2^(2k) + 1"
       }
     ],
-    "correct_text": "2^h - 1",
+    "correct_text": "2^k - 1",
     "explanation": "A Red-Black tree of black-height achieves the minimum number of internal nodes when it has no red nodes at all—meaning every internal node is black and every path O(n",
     "difficulty": "Hard"
   },
@@ -2048,26 +2048,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 6: Binary Search Trees & Red-Black Trees",
     "topic": "Assignment 6 - Q9",
-    "question": "Consider a Red-Black Tree with nodes and height . Let be the time complexity for finding the maximum element in and be the time complexity for in-order traversal. Then which of the following is correct?",
+    "question": "Consider a Red-Black Tree T with n nodes and height h. Let T₁ be the time complexity for finding the maximum element in T and T₂ be the time complexity for in-order traversal. Then which of the following is correct?",
     "options": [
       {
         "letter": "A",
-        "text": "and"
+        "text": "T₁ = Θ(log n) and T₂ = Θ(n log n)"
       },
       {
         "letter": "B",
-        "text": "and"
+        "text": "T₁ = Θ(h) and T₂ = Θ(n)"
       },
       {
         "letter": "C",
-        "text": "and"
+        "text": "T₁ = Θ(1) and T₂ = Θ(n)"
       },
       {
         "letter": "D",
-        "text": "and"
+        "text": "T₁ = Θ(log n) and T₂ = Θ(h log n)"
       }
     ],
-    "correct_text": "and",
+    "correct_text": "T₁ = Θ(h) and T₂ = Θ(n)",
     "explanation": "Finding the maximum element in a Binary Search Tree or Red-Black Tree requires following the rightmost path from the root down to the rightmost leaf, which visits nodes k k 2 +0 2 +1 ⋯ + 2 =k−1 2 −k 1 T n h T 1 T T 2 T =1 Θ(logn",
     "difficulty": "Hard"
   },
@@ -2078,23 +2078,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 6: Binary Search Trees & Red-Black Trees",
     "topic": "Assignment 6 - Q10",
-    "question": "Let be a Red-Black tree with internal nodes. Let and denote the total number of red internal nodes and black internal nodes in respectively. The maximum possible value of the ratio is achieved when",
+    "question": "Let T be a Red-Black tree with n internal nodes. Let N_R and N_B denote the total number of red internal nodes and black internal nodes in T respectively. The maximum possible value of the ratio N_R / N_B is achieved when",
     "options": [
       {
         "letter": "A",
-        "text": "Every black node has exactly two red children"
+        "text": "Every black node has two black children"
       },
       {
         "letter": "B",
-        "text": "Every red node has exactly two red children"
+        "text": "Every red node has two black children"
       },
       {
         "letter": "C",
-        "text": "Every black node has exactly two black children"
+        "text": "Every black node has exactly two red children"
       },
       {
         "letter": "D",
-        "text": "Every red node has exactly two black children"
+        "text": "Every path from root to leaf has only black nodes"
       }
     ],
     "correct_text": "Every black node has exactly two red children",
@@ -2108,7 +2108,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 7: Augmenting Data Structures & Amortized Analysis",
     "topic": "Assignment 7 - Q1",
-    "question": "The Van Emde Boas (vEB) tree is primarily designed for:",
+    "question": "The Van Emde Boas tree is primarily designed for",
     "options": [
       {
         "letter": "A",
@@ -2116,18 +2116,18 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Fast operations on integer keys in a bounded universe {0, ..., u-1} in O(log log u) time"
+        "text": "Maintaining a dynamic set over a fixed universe"
       },
       {
         "letter": "C",
-        "text": "Graph shortest paths"
+        "text": "Graph traversal"
       },
       {
         "letter": "D",
-        "text": "String matching"
+        "text": "Matrix multiplication"
       }
     ],
-    "correct_text": "Fast operations on integer keys in a bounded universe {0, ..., u-1} in O(log log u) time",
+    "correct_text": "Maintaining a dynamic set over a fixed universe",
     "explanation": "A Van Emde Boas (vEB",
     "difficulty": "Medium"
   },
@@ -2168,23 +2168,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 7: Augmenting Data Structures & Amortized Analysis",
     "topic": "Assignment 7 - Q3",
-    "question": "The recurrence relation for most operations in a Van Emde Boas tree of universe size u is:",
+    "question": "The recurrence relation for most operations in a Van Emde Boas tree is",
     "options": [
       {
         "letter": "A",
-        "text": "T(u) = T(√u) + O(1)"
-      },
-      {
-        "letter": "B",
-        "text": "T(u) = 2T(u/2) + O(1)"
-      },
-      {
-        "letter": "C",
         "text": "T(u) = T(u/2) + O(1)"
       },
       {
+        "letter": "B",
+        "text": "T(u) = T(√u) + O(1)"
+      },
+      {
+        "letter": "C",
+        "text": "T(u) = 2T(u/2) + O(u)"
+      },
+      {
         "letter": "D",
-        "text": "T(u) = T(√u) + O(log u)"
+        "text": "T(u) = 2T(√u) + O(√u)"
       }
     ],
     "correct_text": "T(u) = T(√u) + O(1)",
@@ -2296,7 +2296,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Closest Pair of Points n T (n) n T (n)"
+        "text": "Closest Pair of Points"
       },
       {
         "letter": "C",
@@ -2348,26 +2348,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 7: Augmenting Data Structures & Amortized Analysis",
     "topic": "Assignment 7 - Q9",
-    "question": "Consider the recurrence relation T(n) = 2T(√n) + log n. The asymptotic solution of T(n) is:",
+    "question": "Consider the recurrence relation T(n) = 4T(√n) + O(1). The asymptotic solution of T(n) is",
     "options": [
       {
         "letter": "A",
-        "text": "Θ(log n log log n)"
+        "text": "O(log n)"
       },
       {
         "letter": "B",
-        "text": "Θ(log n)"
+        "text": "O((log n)²)"
       },
       {
         "letter": "C",
-        "text": "Θ(√n)"
+        "text": "O(log log n)"
       },
       {
         "letter": "D",
-        "text": "Θ(n)"
+        "text": "O(n)"
       }
     ],
-    "correct_text": "Θ(log n log log n)",
+    "correct_text": "O((log n)²)",
     "explanation": "Let (so and",
     "difficulty": "Hard"
   },
@@ -2378,7 +2378,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 7: Augmenting Data Structures & Amortized Analysis",
     "topic": "Assignment 7 - Q10",
-    "question": "Consider a dynamic table that uses the table doubling strategy, starting with an initial capacity of . What are the actual costs of the , , , , and insertions, respectively?",
+    "question": "Consider a dynamic table that uses the table doubling strategy, starting with an initial capacity of 1. What are the actual costs of the 8th, 16th, 17th, 31st, and 40th insertions, respectively?",
     "options": [
       {
         "letter": "A",
@@ -2408,26 +2408,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q1",
-    "question": "What is the space complexity of representing a graph G = (V, E) using an Adjacency Matrix?",
+    "question": "Which one of the following is correct",
     "options": [
       {
         "letter": "A",
-        "text": "O(|V| + |E|)"
+        "text": "The length of the longest common subsequence (LCS) of the strings \"ABCBDAB\" and \"BDCAB\" is 4"
       },
       {
         "letter": "B",
-        "text": "O(|V|²)"
+        "text": "The time complexity to find the LCS of two sequences of length n using dynamic programming is O(n²)"
       },
       {
         "letter": "C",
-        "text": "O(|E|²)"
+        "text": "The LCS finding problem is used in DNA matching and Plagiarism Detection"
       },
       {
         "letter": "D",
-        "text": "O(|V| log |V|)"
+        "text": "All of the above"
       }
     ],
-    "correct_text": "O(|V|²)",
+    "correct_text": "All of the above",
     "explanation": "An adjacency matrix for a graph with |V| vertices uses a |V| × |V| 2D array, requiring O(|V|²) space regardless of the number of edges.",
     "difficulty": "Medium"
   },
@@ -2468,26 +2468,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q3",
-    "question": "Let K_n be the complete graph with n vertices and its adjacency matrix be A. Let I be the identity matrix of order n and J be the n×n matrix whose all entries are 1. Then which of the following is true?",
+    "question": "Let K_n is the complete graph with n vertices and the adjacency matrix of K_n is denoted by A(K_n). Let I_n is the identity matrix of order n and J_n is the matrix of order n whose all entries are 1. Then which of the following is true",
     "options": [
       {
         "letter": "A",
-        "text": "A = J + I"
+        "text": "The sum of all the entris of A(K_n) is n(n-1)/2"
       },
       {
         "letter": "B",
-        "text": "A = J - I"
+        "text": "I_n + J_n = A(K_n) ∀n ≥ 2"
       },
       {
         "letter": "C",
-        "text": "A = J"
+        "text": "A(K_n) may or may not be symmetric"
       },
       {
         "letter": "D",
-        "text": "A = I - J"
+        "text": "I_n + A(K_n) = J_n ∀n ≥ 2"
       }
     ],
-    "correct_text": "A = J - I",
+    "correct_text": "I_n + A(K_n) = J_n ∀n ≥ 2",
     "explanation": "In the adjacency matrix of a simple complete graph , every pair of distinct vertices is connected by an edge, so all off-diagonal entries are and all diagonal entries (no self-loops",
     "difficulty": "Medium"
   },
@@ -2498,26 +2498,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q4",
-    "question": "Any 3×3×3 Rubik's cube can be solved in at most 20 moves (God's Number). Then the diameter of the Rubik's cube state-space graph is:",
+    "question": "Any 2 × 2 × 2 rubik's cube can be solved in at most d moves. Then",
     "options": [
       {
         "letter": "A",
-        "text": "20"
+        "text": "d = 8"
       },
       {
         "letter": "B",
-        "text": "19"
+        "text": "d = 11"
       },
       {
         "letter": "C",
-        "text": "21"
+        "text": "d = 20"
       },
       {
         "letter": "D",
-        "text": "40"
+        "text": "d = 15"
       }
     ],
-    "correct_text": "20",
+    "correct_text": "d = 11",
     "explanation": "The diameter of the state-space graph (\"God's Number\"",
     "difficulty": "Medium"
   },
@@ -2528,7 +2528,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q5",
-    "question": "Consider the following statements Statement 1: A graph with all vertices having equal degree is known as a complete graph Statement 2: A complete graph with vertices has total edges Statement 3: A 3-regular graph with vertices has exactly edges Statement 4: A 2-regular graph is always a cycle",
+    "question": "Consider the following statements\nStatement 1: A graph with all vertices having equal degree is known as a complete graph\nStatement 2: A complete graph with n vertices has total n(n-2)/2 edges\nStatement 3: A 3-regular graph with 2n vertices has exactly 3n edges\nStatement 4: A 2-regular graph is always a cycle",
     "options": [
       {
         "letter": "A",
@@ -2536,7 +2536,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Only Statement 3 and Statement 4 are true A(K )n K n 1 0 I n 1 1 J n I +n A(K ) =n J n A(K )n n(n − 1) K n A(K )n 2 × 2 × 2 d d = 8 d = 11 d = 20 d = 15 2 × 2 × 2 90∘ 180∘ 1 11 d = 20 3 × 3 × 3 n 2 n(n−2) 2n 3n"
+        "text": "Only Statement 3 and Statement 4 are true"
       },
       {
         "letter": "C",
@@ -2618,26 +2618,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q8",
-    "question": "Which of the following is false in the case of a spanning tree of a graph ?",
+    "question": "Which of the following is false in the case of a spanning tree of a graph G?",
     "options": [
       {
         "letter": "A",
-        "text": "It is tree that spans"
+        "text": "It is tree that spans G"
       },
       {
         "letter": "B",
-        "text": "It is not a subgraph of the"
+        "text": "It is not a subgraph of the G"
       },
       {
         "letter": "C",
-        "text": "It includes every vertex of the"
+        "text": "It includes every vertex of the G"
       },
       {
         "letter": "D",
         "text": "It is acyclic"
       }
     ],
-    "correct_text": "It is not a subgraph of the",
+    "correct_text": "It is not a subgraph of the G",
     "explanation": "By definition, a spanning tree of an undirected connected graph is a subgraph of (",
     "difficulty": "Hard"
   },
@@ -2648,28 +2648,29 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q9",
-    "question": "What is the total weight of the Minimum Spanning Tree of the standard CLRS 9-vertex weighted graph?",
+    "question": "What would be the minimum spanning tree of the given graph?",
     "options": [
       {
         "letter": "A",
-        "text": "37"
+        "text": "{0, 1}, {0, 7}, {7, 6}, {7, 8}, {6, 5}, {5, 2}, {2, 3}, {3, 4}"
       },
       {
         "letter": "B",
-        "text": "39"
+        "text": "{0, 1}, {0, 7}, {7, 6}, {6, 5}, {6, 8}, {8, 2}, {2, 3}, {3, 4}"
       },
       {
         "letter": "C",
-        "text": "41"
+        "text": "{0, 1}, {1, 2}, {2, 8}, {2, 5}, {5, 6}, {6, 7}, {2, 3}, {3, 4}"
       },
       {
         "letter": "D",
-        "text": "35"
+        "text": "{0, 1}, {1, 2}, {2, 8}, {2, 5}, {5, 6}, {6, 7}, {2, 3}, {5, 4}"
       }
     ],
-    "correct_text": "37",
+    "correct_text": "{0, 1}, {1, 2}, {2, 8}, {2, 5}, {5, 6}, {6, 7}, {2, 3}, {3, 4}",
     "explanation": "Using Kruskal's or Prim's algorithm on the weighted graph (the classic CLRS 9- vertex MST example",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "image": "subjects/iaa/images/q89.png"
   },
   {
     "id": 90,
@@ -2686,18 +2687,18 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "The time complexity is using binary heap."
+        "text": "The time complexity is O(E log V) using binary heap."
       },
       {
         "letter": "C",
-        "text": "The time complexity is using Fibonacci heap."
+        "text": "The time complexity is O(E + V log V) using Fibonacci heap."
       },
       {
         "letter": "D",
-        "text": "It may use the binomial max heap to represent the priority queue. (Correct Answer)"
+        "text": "It may use the binomial max heap to represent the priority queue."
       }
     ],
-    "correct_text": "It may use the binomial max heap to represent the priority queue. (Correct Answer)",
+    "correct_text": "It may use the binomial max heap to represent the priority queue.",
     "explanation": "Prim's algorithm repeatedly selects the vertex with the minimum key value (EXTRACT-MIN and DECREASE-KEY",
     "difficulty": "Hard"
   },
@@ -2708,11 +2709,11 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q1",
-    "question": "What is the worst-case running time of Dijkstra's algorithm using a Fibonacci heap?",
+    "question": "What is worst case running time of Dijkstra's algorithm using Fibonacci heap?",
     "options": [
       {
         "letter": "A",
-        "text": "O(E log V)"
+        "text": "O(V)"
       },
       {
         "letter": "B",
@@ -2720,11 +2721,11 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": "O(V²)"
+        "text": "O(E)"
       },
       {
         "letter": "D",
-        "text": "O(E)"
+        "text": "O(E log V)"
       }
     ],
     "correct_text": "O(E + V log V)",
@@ -2738,23 +2739,23 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q2",
-    "question": "Let G = (V, E) be a graph with n vertices and m edges. What is the tightest upper bound on the running time of Depth First Search of G assuming adjacency matrix representation?",
+    "question": "Let G be a graph with n vertices and m edges. What is the tightest upper bound on the running time of Depth First Search of G? Assume that the graph is represented using adjacency matrix.",
     "options": [
       {
         "letter": "A",
-        "text": "O(n²)"
+        "text": "O(n)"
       },
       {
         "letter": "B",
-        "text": "O(n + m)"
+        "text": "O(m + n)"
       },
       {
         "letter": "C",
-        "text": "O(m)"
+        "text": "O(n²)"
       },
       {
         "letter": "D",
-        "text": "O(n log n)"
+        "text": "O(mn)"
       }
     ],
     "correct_text": "O(n²)",
@@ -2798,15 +2799,15 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q4",
-    "question": "What is the running time of Bellman-Ford algorithm for a complete graph with n vertices?",
+    "question": "What is the running time of Bellman Ford algorithm for a complete graph with n vertices?",
     "options": [
       {
         "letter": "A",
-        "text": "O(n³)"
+        "text": "O(n²)"
       },
       {
         "letter": "B",
-        "text": "O(n²)"
+        "text": "O(n³)"
       },
       {
         "letter": "C",
@@ -2814,7 +2815,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": "O(n⁴)"
+        "text": "O(n)"
       }
     ],
     "correct_text": "O(n³)",
@@ -2828,26 +2829,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q5",
-    "question": "In a depth-first traversal of a graph G with n vertices, m edges are marked as tree edges. The number of connected components in G is:",
+    "question": "In a depth-first traversal of a graph G with n vertices, k edges are marked as tree edges. The number of connected components in G is",
     "options": [
       {
         "letter": "A",
-        "text": "n - m"
+        "text": "k"
       },
       {
         "letter": "B",
-        "text": "n + m"
+        "text": "k + 1"
       },
       {
         "letter": "C",
-        "text": "m"
+        "text": "n - k - 1"
       },
       {
         "letter": "D",
-        "text": "n - 1"
+        "text": "n - k"
       }
     ],
-    "correct_text": "n - m",
+    "correct_text": "n - k",
     "explanation": "During a Depth-First Search (DFS",
     "difficulty": "Medium"
   },
@@ -2858,7 +2859,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q6",
-    "question": "Consider the following graph: (Graph with vertices where connects to ; connects to ; connects to ; connects to ; connects to ; and connects to ) Among the following sequences: I. a b e g h f (shown as a b c g h f in standard problem notation) II. a b f e h g (shown as a b f c h g) III. a b f h g e (shown as a b f h g c) IV. a f g h b e (shown as a f g h b c) Which are the depth-first traversals of the above graph?",
+    "question": "Consider the following graph: Among the following sequences:\nI. a b e g h f\nII. a b f e h g\nIII. a b f h g e\nIV. a f g h b e\nWhich are the depth-first traversals of the above graph?",
     "options": [
       {
         "letter": "A",
@@ -2879,7 +2880,8 @@ window.IAA_DATA = [
     ],
     "correct_text": "I, III and IV only",
     "explanation": "Tracing each candidate sequence starting at vertex in the undirected graph: Sequence I (a -> b -> c -> g -> h -> f",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "image": "subjects/iaa/images/q96.png"
   },
   {
     "id": 97,
@@ -2918,7 +2920,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q8",
-    "question": "Consider the following statements Statement 1. If Graph has negative edges then Bellman-Ford Algorithm works. Statement 2. A sub path of a shortest path is a shortest path. Which of the following is correct?",
+    "question": "Consider the following statements Statement 1. If Graph G has negative edges then Bellman-Ford Algorithm works. Statement 2. A sub path of a shortest path is a shortest path. Which of the following is correct?",
     "options": [
       {
         "letter": "A",
@@ -2948,7 +2950,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q9",
-    "question": "Let be a simple undirected connected graph. Let be a depth-first search (DFS) tree of , and let be a breadth-first search (BFS) tree of . Consider the following statements: Statement 1. No edge of is a cross edge with respect to . (A cross edge in connects two vertices neither of which is an ancestor of the other in .) Statement 2. For every edge , if is at depth and is at depth in , then . Then which of the following is correct",
+    "question": "Let G = (V, E) be a simple undirected connected graph. Let T_D be a depth-first search (DFS) tree of G, and let T_B be a breadth-first search (BFS) tree of G. Consider the following statements: Statement 1. No edge of G is a cross edge with respect to T_D. (A cross edge in G connects two vertices neither of which is an ancestor of the other in T_D.) Statement 2. For every edge (u, v) ∈ E, if u is at depth i and v is at depth j in T_B, then |i - j| = 1. Then which of the following is correct",
     "options": [
       {
         "letter": "A",
@@ -2994,7 +2996,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": "Doubly Linked list G = (V ,E) T D G T B G G T D G T D (u,v) ∈E u i v j T B ∣i −j∣ = 1 u v u u (u,v) ∈E i =j ∣i −j∣ = 0 K 3 1 ∣i −j∣ ≤ 1 ∣i −j∣ = 1"
+        "text": "Doubly Linked list"
       }
     ],
     "correct_text": "Queue",
@@ -3016,18 +3018,18 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": "Bellman-Ford Algorithm"
+        "text": "Bellman–Ford Algorithm"
       },
       {
         "letter": "C",
-        "text": "Kruskal's Algorithm"
+        "text": "BFS"
       },
       {
         "letter": "D",
         "text": "Prim's Algorithm"
       }
     ],
-    "correct_text": "Bellman-Ford Algorithm",
+    "correct_text": "Bellman–Ford Algorithm",
     "explanation": "After relaxing all edges times, the Bellman-Ford Algorithm performs one extra pass over all edges. If any edge still satisfies , a negative-weight cycle reachable from the source exists and is detected.",
     "difficulty": "Medium"
   },
@@ -3038,7 +3040,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 10: All-Pairs Shortest Paths & Maximum Flow",
     "topic": "Assignment 10 - Q2",
-    "question": "Which of the following is not a valid topological ordering of the following DAG? (Directed Acyclic Graph with edges: , , , , , and )",
+    "question": "Which of the following is not a valid topological ordering of the following DAG?",
     "options": [
       {
         "letter": "A",
@@ -3050,16 +3052,17 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": "places 2 before 1, violating the edge constraint .)"
+        "text": "2 1 3 4 5 6"
       },
       {
         "letter": "D",
         "text": "1 2 3 5 4 6"
       }
     ],
-    "correct_text": "places 2 before 1, violating the edge constraint .)",
+    "correct_text": "2 1 3 4 5 6",
     "explanation": "In a valid topological ordering of a Directed Acyclic Graph (DAG",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "image": "subjects/iaa/images/q102.png"
   },
   {
     "id": 103,
@@ -3098,26 +3101,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 10: All-Pairs Shortest Paths & Maximum Flow",
     "topic": "Assignment 10 - Q4",
-    "question": "In a graph with n vertices, how many comparisons are performed by the Floyd-Warshall algorithm?",
+    "question": "In a graph with 4 vertices, how many comparisons are performed by the Floyd–Warshall algorithm?",
     "options": [
       {
         "letter": "A",
-        "text": "n²"
+        "text": "16"
       },
       {
         "letter": "B",
-        "text": "n³"
+        "text": "64"
       },
       {
         "letter": "C",
-        "text": "n log n"
+        "text": "24"
       },
       {
         "letter": "D",
-        "text": "2ⁿ"
+        "text": "48"
       }
     ],
-    "correct_text": "n³",
+    "correct_text": "64",
     "explanation": "The Floyd-Warshall algorithm runs three nested loops—for intermediate vertex , source , and destination —checking once per iteration. For vertices, it performs comparisons.",
     "difficulty": "Medium"
   },
@@ -3132,11 +3135,11 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": ")"
+        "text": "The shortest path using intermediate vertices from {1, ..., k}"
       },
       {
         "letter": "B",
-        "text": "The shortest path using exactly edges"
+        "text": "The shortest path using exactly k edges"
       },
       {
         "letter": "C",
@@ -3147,7 +3150,7 @@ window.IAA_DATA = [
         "text": "The BFS tree"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "The shortest path using intermediate vertices from {1, ..., k}",
     "explanation": "In the Floyd–Warshall algorithm, the dynamic programming state defines the weight of the shortest path from vertex to vertex such that all intermediate vertices on the path are drawn exclusively from the subset .",
     "difficulty": "Medium"
   },
@@ -3166,7 +3169,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": ")"
+        "text": "Johnson’s Algorithm"
       },
       {
         "letter": "C",
@@ -3177,7 +3180,7 @@ window.IAA_DATA = [
         "text": "BFS"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "Johnson’s Algorithm",
     "explanation": "Johnson's algorithm reweights edges using Bellman–Ford in time to eliminate negative edge weights and then runs Dijkstra's algorithm from every vertex, achieving an overall time complexity of with a Fibonacci heap. On sparse graphs where , this simplifies to , which significantly outperforms Floyd– Warshall's time complexity.",
     "difficulty": "Hard"
   },
@@ -3200,14 +3203,14 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": ")"
+        "text": "Dijkstra"
       },
       {
         "letter": "D",
         "text": "Johnson"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "Dijkstra",
     "explanation": "When all edge weights are non-negative, Dijkstra's algorithm is preferred for the single-source shortest path problem because its greedy vertex-selection approach runs in time with a Fibonacci heap (or with a binary heap",
     "difficulty": "Hard"
   },
@@ -3218,7 +3221,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 10: All-Pairs Shortest Paths & Maximum Flow",
     "topic": "Assignment 10 - Q8",
-    "question": "Johnson's edge reweighting preserves",
+    "question": "Johnson’s edge reweighting preserves",
     "options": [
       {
         "letter": "A",
@@ -3230,14 +3233,14 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": ")"
+        "text": "Shortest paths"
       },
       {
         "letter": "D",
         "text": "Number of edges"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "Shortest paths",
     "explanation": "Johnson's algorithm assigns a potential value to every vertex using Bellman-Ford and reweights each edge as . Because intermediate vertex potentials cancel out along any path — yielding —the relative order of path weights between any pair of vertices remains unchanged, strictly preserving shortest paths.",
     "difficulty": "Hard"
   },
@@ -3248,28 +3251,29 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 10: All-Pairs Shortest Paths & Maximum Flow",
     "topic": "Assignment 10 - Q9",
-    "question": "Consider the directed weighted graph on vertices {A, B, C, D} with edges A→B(2), B→C(3), C→D(1), D→A(4), A→D(7), D→B(6). Using Floyd-Warshall, what is the shortest distance row from A to [A, B, C, D]?",
+    "question": "Consider the following directed weighted graph. Using the Floyd–Warshall algorithm, which of the following matrices gives the shortest path distances between every pair of vertices?",
     "options": [
       {
         "letter": "A",
-        "text": "[0, 2, 5, 6]"
+        "text": "[[0, 2, 5, 6], [8, 0, 3, 4], [5, 7, 0, 1], [4, 6, 9, 0]]"
       },
       {
         "letter": "B",
-        "text": "[0, 2, 5, 7]"
+        "text": "[[0, 2, 3, 7], [8, 0, 3, 6], [5, 6, 0, 1], [4, 6, 9, 0]]"
       },
       {
         "letter": "C",
-        "text": "[0, 6, 5, 4]"
+        "text": "[[0, 2, 5, 7], [8, 0, 4, 4], [5, 7, 0, 2], [4, 6, 9, 0]]"
       },
       {
         "letter": "D",
-        "text": "[0, 2, 3, 6]"
+        "text": "[[0, 2, 5, 6], [7, 0, 3, 6], [5, 8, 0, 1], [4, 6, 9, 1]]"
       }
     ],
-    "correct_text": "[0, 2, 5, 6]",
+    "correct_text": "[[0, 2, 5, 6], [8, 0, 3, 4], [5, 7, 0, 1], [4, 6, 9, 0]]",
     "explanation": "Tracing the shortest paths for each source vertex in order: From : ; ; ; (shorter than direct or depending on edge direction; here matches row 1: [0, 2, 5, 6]",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "image": "subjects/iaa/images/q109.png"
   },
   {
     "id": 110,
@@ -3278,7 +3282,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 10: All-Pairs Shortest Paths & Maximum Flow",
     "topic": "Assignment 10 - Q10",
-    "question": "Consider the weighted directed graph with edges S→A(5), S→B(2), B→A(1), A→C(-2), B→C(4). Using Bellman-Ford from source S, what is the shortest distance from S to C?",
+    "question": "Consider the following weighted directed graph. Bellman–Ford algorithm is executed with source vertex S. What is the shortest distance from S to C?",
     "options": [
       {
         "letter": "A",
@@ -3299,7 +3303,8 @@ window.IAA_DATA = [
     ],
     "correct_text": "1",
     "explanation": "Comparing all directed paths from to : : : : (shortest path",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "image": "subjects/iaa/images/q110.png"
   },
   {
     "id": 111,
@@ -3308,15 +3313,15 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 11: Disjoint Sets & Network Flow",
     "topic": "Assignment 11 - Q1",
-    "question": "Which of the following are operations in the Disjoint Set (Union-Find) data structure?",
+    "question": "Which of the following are operations in Disjoint Set data structure?",
     "options": [
       {
         "letter": "A",
-        "text": "Make-Set"
+        "text": "Make Set"
       },
       {
         "letter": "B",
-        "text": "Find-Set"
+        "text": "Find"
       },
       {
         "letter": "C",
@@ -3338,7 +3343,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 11: Disjoint Sets & Network Flow",
     "topic": "Assignment 11 - Q2",
-    "question": "Which of the following is true. Statement 1: Make Set operation has time complexity . Statement 2: Find operation can be performed with time-complexity at least since it needs to traverse the array to the first element.",
+    "question": "Which of the following is true.\nStatement 1: Make Set operation has time complexity Θ(1).\nStatement 2: Find operation can be performed with time-complexity at least Θ(n) since it needs to traverse the array to the first element.",
     "options": [
       {
         "letter": "A",
@@ -3346,18 +3351,18 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": ") (Options"
+        "text": "Only Statement 1 is correct"
       },
       {
         "letter": "C",
-        "text": "and"
+        "text": "Only Statement 2 is correct"
       },
       {
         "letter": "D",
-        "text": "are below the scroll fold)"
+        "text": "Statement 1 and Statement 2 both are incorrect"
       }
     ],
-    "correct_text": ") (Options",
+    "correct_text": "Only Statement 1 is correct",
     "explanation": "Statement 1 is true: Creating a new singleton set (Make-Set(x",
     "difficulty": "Medium"
   },
@@ -3368,11 +3373,11 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 11: Disjoint Sets & Network Flow",
     "topic": "Assignment 11 - Q3",
-    "question": "What is the amortized time-complexity of the union/find operation with path-compression and union by rank for the disjoint set data structure?",
+    "question": "What is the amortized time-complexity of the union operation with path-compression using rank (or height of tree) for the disjoint set data structure?",
     "options": [
       {
         "letter": "A",
-        "text": "O(α(n))"
+        "text": "O(α(n)), where α(n) is the Inverse Ackermann function."
       },
       {
         "letter": "B",
@@ -3384,10 +3389,10 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": "O(n)"
+        "text": "O(n²)"
       }
     ],
-    "correct_text": "O(α(n))",
+    "correct_text": "O(α(n)), where α(n) is the Inverse Ackermann function.",
     "explanation": "When both union by rank (or size",
     "difficulty": "Medium"
   },
@@ -3398,26 +3403,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 11: Disjoint Sets & Network Flow",
     "topic": "Assignment 11 - Q4",
-    "question": "Which of the following is true when is a graph representing a network flow, , and represent the positive flow, net flow and flow capacity of an edge respectively.",
+    "question": "Which of the following is true when G = (V, E) is a graph representing a network flow, p(u, v), f(u, v) and c(u, v) represent the positive flow, net flow and flow capacity of an edge (u, v) ∈ E(G) respectively.",
     "options": [
       {
         "letter": "A",
-        "text": "reverses the capacity constraint ( is the valid inequality), and option"
+        "text": "0 ≤ c(u, v) ≤ p(u, v)"
       },
       {
         "letter": "B",
-        "text": ")"
+        "text": "f(u, v) = -f(v, u)"
       },
       {
         "letter": "C",
-        "text": "fails whenever positive flow exists in both directions.)"
+        "text": "f(u, v) = p(u, v) for all vertex u, v ∈ V(G)"
       },
       {
         "letter": "D",
         "text": "All of the above"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "f(u, v) = -f(v, u)",
     "explanation": "By the skew-symmetry property of net flow in a flow network, the net flow from to equals the negative of the net flow from to : (where",
     "difficulty": "Medium"
   },
@@ -3428,11 +3433,11 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 11: Disjoint Sets & Network Flow",
     "topic": "Assignment 11 - Q5",
-    "question": "Given a flow network, let be any flow and let be any cut. Then, the net flow across is ..... the value of .",
+    "question": "Given a flow network, let f be any flow and let (A, B) be any s - t cut. Then, the net flow across (A, B) is ..... the value of f.",
     "options": [
       {
         "letter": "A",
-        "text": ") O(n )2 m n O(m ⋅α(n)) O(α(n)) α(n) G = (V ,E) p(u,v) f(u,v) c(u,v) (u,v) ∈E(G) 0 ≤c(u,v) ≤p(u,v) f(u,v) = −f(v,u) f(u,v) =p(u,v) u,v ∈V (G) u v v u f(u,v) = −f(v,u) f(u,v) = p(u,v) −p(v,u) 0 ≤p(u,v) ≤c(u,v) f (A,B) s −t (A,B) f"
+        "text": "Equal to"
       },
       {
         "letter": "B",
@@ -3447,7 +3452,7 @@ window.IAA_DATA = [
         "text": "None of the above"
       }
     ],
-    "correct_text": ") O(n )2 m n O(m ⋅α(n)) O(α(n)) α(n) G = (V ,E) p(u,v) f(u,v) c(u,v) (u,v) ∈E(G) 0 ≤c(u,v) ≤p(u,v) f(u,v) = −f(v,u) f(u,v) =p(u,v) u,v ∈V (G) u v v u f(u,v) = −f(v,u) f(u,v) = p(u,v) −p(v,u) 0 ≤p(u,v) ≤c(u,v) f (A,B) s −t (A,B) f",
+    "correct_text": "Equal to",
     "explanation": "By the Flow-Cut Lemma in network flow theory, for any valid flow in a network and any cut (where and",
     "difficulty": "Medium"
   },
@@ -3458,28 +3463,29 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 11: Disjoint Sets & Network Flow",
     "topic": "Assignment 11 - Q6",
-    "question": "What is the maximum possible flow for the standard 6-vertex CLRS flow network from source 0 to sink 5 (with capacities 0→1:16, 0→2:13, 1→2:10, 2→1:4, 1→3:12, 3→2:9, 2→4:14, 4→3:7, 3→5:20, 4→5:4)?",
+    "question": "What is the maximum possible flow for the given graph. The flow capacity of each edge is given in the graph.",
     "options": [
       {
         "letter": "A",
-        "text": "19"
+        "text": "12"
       },
       {
         "letter": "B",
-        "text": "21"
+        "text": "18"
       },
       {
         "letter": "C",
-        "text": "23"
+        "text": "15"
       },
       {
         "letter": "D",
-        "text": "29"
+        "text": "17"
       }
     ],
-    "correct_text": "23",
+    "correct_text": "15",
     "explanation": "Finding the maximum flow by augmenting paths (or using the Max-Flow Min-Cut Theorem",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "image": "subjects/iaa/images/q116.png"
   },
   {
     "id": 117,
@@ -3492,7 +3498,7 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": ")"
+        "text": "Finding a flow between source and sink that is maximum"
       },
       {
         "letter": "B",
@@ -3507,7 +3513,7 @@ window.IAA_DATA = [
         "text": "Computing a minimum spanning tree"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "Finding a flow between source and sink that is maximum",
     "explanation": "The Maximum Flow Problem seeks to route the greatest possible total amount of flow from a designated source vertex to a sink vertex through a directed capacity network without exceeding the capacity of any edge and while obeying flow conservation at all intermediate vertices.",
     "difficulty": "Hard"
   },
@@ -3534,10 +3540,10 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": ") S →A →B →T 5 S →C →D →T 8 S →A →C →D →T min(5, 2, 2, 2) = 2 = 5 + 8 + 2 = 15 s t"
+        "text": "None of the above"
       }
     ],
-    "correct_text": ") S →A →B →T 5 S →C →D →T 8 S →A →C →D →T min(5, 2, 2, 2) = 2 = 5 + 8 + 2 = 15 s t",
+    "correct_text": "None of the above",
     "explanation": "In the standard disjoint-set forest representation, each set is represented as a general rooted tree with arbitrary branching factor—nodes simply store a pointer to their parent rather than restricting the number of children to (binary",
     "difficulty": "Hard"
   },
@@ -3556,7 +3562,7 @@ window.IAA_DATA = [
       },
       {
         "letter": "B",
-        "text": ")"
+        "text": "It should maintain flow conservation"
       },
       {
         "letter": "C",
@@ -3567,7 +3573,7 @@ window.IAA_DATA = [
         "text": "The vertex should be a sink vertex"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "It should maintain flow conservation",
     "explanation": "In a flow network, any intermediate vertex can freely combine incoming flows and split or distribute outgoing flows across its incident edges in any manner— provided it satisfies the flow conservation constraint ( , meaning total flow entering equals total flow leaving",
     "difficulty": "Hard"
   },
@@ -3582,22 +3588,22 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "(conservation of flows)"
+        "text": "1 (conservation of flows)"
       },
       {
         "letter": "B",
-        "text": ")"
+        "text": "2 (conservation of flows and capacity constraints)"
       },
       {
         "letter": "C",
-        "text": "(conservation of flows, capacity constraints, external constraints)"
+        "text": "3 (conservation of flows, capacity constraints, external constraints)"
       },
       {
         "letter": "D",
         "text": "None of the above"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "2 (conservation of flows and capacity constraints)",
     "explanation": "By definition, a valid flow in a flow network must satisfy two fundamental constraints: 2 3 v ∈V ∖ {s,t} f(u,v",
     "difficulty": "Hard"
   },
@@ -3608,7 +3614,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 12: NP-Completeness & Computational Complexity",
     "topic": "Assignment 12 - Q1",
-    "question": "What is the minimum cut edge set of the standard 6-vertex CLRS flow network from source 0 to sink 5?",
+    "question": "What is the minimum cut of the following network?",
     "options": [
       {
         "letter": "A",
@@ -3629,7 +3635,8 @@ window.IAA_DATA = [
     ],
     "correct_text": "({1, 3}, {4, 3}, {4, 5})",
     "explanation": "Partitioning the vertices into and gives the minimum cut. The forward edges crossing from to are with capacity , with capacity , and with capacity , yielding a minimum cut capacity—and maximum flow—of . Note that the backward edge goes from to , so it is not included in the forward cut edges.",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "image": "subjects/iaa/images/q121.png"
   },
   {
     "id": 122,
@@ -3642,22 +3649,22 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "Prim's algorithm"
+        "text": "Prim’s algorithm"
       },
       {
         "letter": "B",
-        "text": "Kruskal's algorithm"
+        "text": "Kruskal’s algorithm"
       },
       {
         "letter": "C",
-        "text": "Dijkstra's algorithm"
+        "text": "Dijkstra’s algorithm"
       },
       {
         "letter": "D",
-        "text": ")"
+        "text": "Ford-Fulkerson algorithm"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "Ford-Fulkerson algorithm",
     "explanation": "The Ford-Fulkerson algorithm computes the maximum flow in a flow network by repeatedly finding augmenting paths from the source to the sink in the residual graph and pushing flow along them until no augmenting path remains. Prim's and Kruskal's algorithms find Minimum Spanning Trees, while Dijkstra's algorithm solves the single-source shortest path problem.",
     "difficulty": "Medium"
   },
@@ -3668,11 +3675,11 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 12: NP-Completeness & Computational Complexity",
     "topic": "Assignment 12 - Q3",
-    "question": "Consider the following statements Statement 1: Dynamic programming divides a problem into reasonable number of sub- problems whose solution relate directed cyclic graph via. guessing parts of solution. Statement 2: When dynamic programming is applied to a problem, it takes far less time as compared to other methods that don't take advantage of overlapping subproblems. Then which of the following is correct?",
+    "question": "Consider the following statements\nStatement 1: Dynamic programming divides a problem into reasonable number of sub-problems whose solution relate directed cyclic graph via. guessing parts of solution.\nStatement 2: When dynamic programming is applied to a problem, it takes far less time as compared to other methods that don't take advantage of overlapping subproblems.\nThen which of the following is correct?",
     "options": [
       {
         "letter": "A",
-        "text": ")"
+        "text": "Statement 1 is false but Statement 2 is true"
       },
       {
         "letter": "B",
@@ -3687,7 +3694,7 @@ window.IAA_DATA = [
         "text": "Both Statements are false"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "Statement 1 is false but Statement 2 is true",
     "explanation": "Statement 1 is false: Subproblem dependencies in dynamic programming must form a directed acyclic graph (DAG",
     "difficulty": "Medium"
   },
@@ -3702,7 +3709,7 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": ")"
+        "text": "Finding a flow between source and sink that is maximum"
       },
       {
         "letter": "B",
@@ -3717,7 +3724,7 @@ window.IAA_DATA = [
         "text": "Computing a minimum spanning tree"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "Finding a flow between source and sink that is maximum",
     "explanation": "The Maximum Flow Problem seeks to route the maximum possible total amount of flow from a designated source vertex to a sink vertex through a directed capacity network while respecting edge capacity limits and flow conservation at all intermediate vertices.",
     "difficulty": "Medium"
   },
@@ -3740,14 +3747,14 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": "P class problem s t"
+        "text": "P class problem"
       },
       {
         "letter": "D",
-        "text": ")"
+        "text": "NP-complete problem"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "NP-complete problem",
     "explanation": "Determining whether a given graph contains a Hamiltonian path—a simple path visiting every vertex exactly once—is in (a proposed path can be verified in polynomial time",
     "difficulty": "Medium"
   },
@@ -3770,14 +3777,14 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": ")"
+        "text": "NP-complete"
       },
       {
         "letter": "D",
         "text": "NP-hard"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "NP-complete",
     "explanation": "By the Cook–Levin theorem, the Boolean Conjunctive Normal Form Satisfiability problem (CNF-SAT",
     "difficulty": "Hard"
   },
@@ -3788,26 +3795,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 12: NP-Completeness & Computational Complexity",
     "topic": "Assignment 12 - Q7",
-    "question": "If f is a flow on G = (V, E), the residual network G_f = (V, E_f) is the graph with strictly positive residual capacities if:",
+    "question": "If f be a flow on G = (V, E). The residual network G_f(V, E_f) is the graph with strictly positive residual capacities if",
     "options": [
       {
         "letter": "A",
-        "text": "c_f(u,v) = c(u,v) - f(u,v) > 0"
+        "text": "C_f(u, v) = C(u, v) - f(u, v) > 0"
       },
       {
         "letter": "B",
-        "text": "c_f(u,v) = f(u,v) - c(u,v) > 0"
+        "text": "C_f(u, v) = f(u, v) - C(u, v) > 0"
       },
       {
         "letter": "C",
-        "text": "c_f(u,v) = c(u,v) - f(u,v) < 0"
+        "text": "C_f(u, v) = C(u, v) - f(u, v) < 0"
       },
       {
         "letter": "D",
-        "text": "c_f(u,v) = c(u,v) + f(u,v) = 0"
+        "text": "C_f(u, v) = f(u, v) - C(u, v) < 0"
       }
     ],
-    "correct_text": "c_f(u,v) = c(u,v) - f(u,v) > 0",
+    "correct_text": "C_f(u, v) = C(u, v) - f(u, v) > 0",
     "explanation": "The residual capacity of an edge represents how much additional flow can be pushed from to without exceeding its capacity , which equals . The residual network includes only those edges with strictly positive residual capacity, i.e., .",
     "difficulty": "Hard"
   },
@@ -3822,7 +3829,7 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": ")"
+        "text": "It has an exponential time complexity"
       },
       {
         "letter": "B",
@@ -3834,10 +3841,10 @@ window.IAA_DATA = [
       },
       {
         "letter": "D",
-        "text": "it has a time complexity of"
+        "text": "it has a time complexity of O(n²)"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "It has an exponential time complexity",
     "explanation": "In the naive recursive solution to the Subset Sum problem on a set of elements, each element has two choices—either to be included in the subset or excluded from it—creating a binary recursion tree of depth with up to leaf states, resulting in exponential time complexity.",
     "difficulty": "Hard"
   },
@@ -3848,26 +3855,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 12: NP-Completeness & Computational Complexity",
     "topic": "Assignment 12 - Q9",
-    "question": "Let be an NP-complete problem and and be two other problems not known to be in NP. is polynomial time reducible to and is polynomial-time reducible to . Which one of the following statements is true?",
+    "question": "Let S be an NP-complete problem and Q and R be two other problems not known to be in NP. Q is polynomial time reducible to S and S is polynomial-time reducible to R. Which one of the following statements is true?",
     "options": [
       {
         "letter": "A",
-        "text": "is NP-complete"
+        "text": "R is NP-complete"
       },
       {
         "letter": "B",
-        "text": ") C (u,v) =f f(u,v) −C(u,v) < 0 C (u,v)f (u,v) u v C(u,v) C(u,v) −f(u,v) G =f (V ,E )f C (u,v) =f C(u,v) −f(u,v) > 0 O(n )2 n n 2n O(2 )n S Q R Q S S R R R"
+        "text": "R is NP-hard"
       },
       {
         "letter": "C",
-        "text": "is NP-complete"
+        "text": "Q is NP-complete"
       },
       {
         "letter": "D",
-        "text": "is NP-hard"
+        "text": "Q is NP-hard"
       }
     ],
-    "correct_text": ") C (u,v) =f f(u,v) −C(u,v) < 0 C (u,v)f (u,v) u v C(u,v) C(u,v) −f(u,v) G =f (V ,E )f C (u,v) =f C(u,v) −f(u,v) > 0 O(n )2 n n 2n O(2 )n S Q R Q S S R R R",
+    "correct_text": "R is NP-hard",
     "explanation": "Since is -complete, every problem in is polynomial-time reducible to . Because and polynomial-time reducibility is transitive, every problem in is polynomial-time reducible to —which by definition means is NP-hard. cannot be declared -complete because it is not known to be in . Reducing only places inside (since",
     "difficulty": "Hard"
   },
@@ -3890,14 +3897,14 @@ window.IAA_DATA = [
       },
       {
         "letter": "C",
-        "text": ")"
+        "text": "P3 is undecidable if P2 is reducible to P3"
       },
       {
         "letter": "D",
         "text": "P3 is decidable if P3 is reducible to P2's complement"
       }
     ],
-    "correct_text": ")",
+    "correct_text": "P3 is undecidable if P2 is reducible to P3",
     "explanation": "By the fundamental property of reductions (",
     "difficulty": "Hard"
   }

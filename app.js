@@ -674,6 +674,23 @@ function loadQuestion(idx) {
   currentQidTag.textContent = `Orig #Q${q.id}`;
   questionText.textContent = q.question;
 
+  // Render diagram/image if present
+  let qImgEl = document.getElementById('question-diagram-img');
+  if (q.image) {
+    if (!qImgEl) {
+      qImgEl = document.createElement('img');
+      qImgEl.id = 'question-diagram-img';
+      qImgEl.style.cssText = 'display:block; max-width:100%; max-height:380px; margin:12px auto 4px; border-radius:10px; border:1px solid var(--border-color, #e2e8f0); box-shadow:0 2px 8px rgba(0,0,0,0.06);';
+      questionText.insertAdjacentElement('afterend', qImgEl);
+    }
+    qImgEl.src = q.image;
+    qImgEl.alt = `Diagram for ${q.topic || 'Question'}`;
+    qImgEl.style.display = 'block';
+  } else if (qImgEl) {
+    qImgEl.style.display = 'none';
+    qImgEl.src = '';
+  }
+
   // Flag Status
   flagText.textContent = flaggedQuestions.has(currentIndex) ? 'Unflag' : 'Flag';
   flagBtn.classList.toggle('btn-warning', flaggedQuestions.has(currentIndex));
