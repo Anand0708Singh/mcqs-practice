@@ -1463,3 +1463,39 @@ body {
 .frac-den {
   padding: 1px 4px 0;
 }
+
+/* 2D Matrix Formatting */
+.matrix-wrap {
+  display: inline-flex;
+  align-items: stretch;
+  vertical-align: middle;
+  position: relative;
+  padding: 4px 10px;
+  margin: 2px 4px;
+  border-left: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+}
+.matrix-wrap::before,
+.matrix-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  border-top: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+}
+.matrix-wrap::before {
+  left: 0;
+}
+.matrix-wrap::after {
+  right: 0;
+}
+.matrix-grid {
+  display: grid;
+  gap: 4px 14px;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.95em;
+  line-height: 1.3;
+}

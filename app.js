@@ -727,6 +727,14 @@ function loadQuestion(idx) {
 
 function formatMathHtml(str) {
   let s = escapeHtml(str);
+  // 0. 2D Matrix rendering: [[0, 2, 5, 6], [8, 0, 3, 4], ...]
+  s = s.replace(/\[\[(\d+(?:,\s*\d+)*)\](?:,\s*\[(\d+(?:,\s*\d+)*)\])+\]/g, (match) => {
+    const rows = [...match.matchAll(/\[(\d+(?:,\s*\d+)*)\]/g)].map(m =>
+      m[1].split(',').map(x => `<span>${x.trim()}</span>`).join('')
+    );
+    const cols = rows[0].match(/<span>/g).length;
+    return `<span class="matrix-wrap"><span class="matrix-grid" style="grid-template-columns: repeat(${cols}, minmax(1.3em, auto));">${rows.join('')}</span></span>`;
+  });
   const frac = (n, d) => `<span class="frac"><span class="frac-num">${n}</span><span class="frac-den">${d}</span></span>`;
   // 1. Ceiling/floor fractions: ⌈i ÷ 2⌉ or ⌊i ÷ 2⌋
   s = s.replace(/⌈([^⌉]+?)\s*[÷\/]\s*([^⌉]+?)⌉/g, (_, n, d) => `<span class="ceil-floor">⌈${frac(n, d)}⌉</span>`);
