@@ -248,26 +248,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 0: Prerequisites & Mathematical Foundations",
     "topic": "Assignment 0 - Q9",
-    "question": "The octal expansion of (110101011)_2 is:",
+    "question": "The octal expansion of (110101011)₂ is:",
     "options": [
       {
         "letter": "A",
-        "text": "(653)_8"
+        "text": "(653)₈"
       },
       {
         "letter": "B",
-        "text": "(645)_8"
+        "text": "(645)₈"
       },
       {
         "letter": "C",
-        "text": "(651)_8"
+        "text": "(651)₈"
       },
       {
         "letter": "D",
-        "text": "(643)_8"
+        "text": "(643)₈"
       }
     ],
-    "correct_text": "(653)_8",
+    "correct_text": "(653)₈",
     "explanation": "Group the binary digits into sets of 3 from right to left: 110 = , 101 = , and 011 = , giving .",
     "difficulty": "Medium"
   },
@@ -788,7 +788,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q7",
-    "question": "In Strassen’s matrix multiplication of order n, consider the following statements\nStatement 1: Number of matrix multiplication of order n/2 is reduced to 7\nStatement 2: The time-complexity is Θ(n^2.61)\nStatement 3: It uses divide and conquer technique",
+    "question": "In Strassen’s matrix multiplication of order n, consider the following statements\nStatement 1: Number of matrix multiplication of order n/2 is reduced to 7\nStatement 2: The time-complexity is Θ(n²·⁶¹)\nStatement 3: It uses divide and conquer technique",
     "options": [
       {
         "letter": "A",
@@ -1992,22 +1992,22 @@ window.IAA_DATA = [
     "options": [
       {
         "letter": "A",
-        "text": "2^k - 1"
+        "text": "2ᵏ - 1"
       },
       {
         "letter": "B",
-        "text": "2^k + 1"
+        "text": "2ᵏ + 1"
       },
       {
         "letter": "C",
-        "text": "2^(2k) - 1"
+        "text": "2²ᵏ - 1"
       },
       {
         "letter": "D",
-        "text": "2^(2k) + 1"
+        "text": "2²ᵏ + 1"
       }
     ],
-    "correct_text": "2^k - 1",
+    "correct_text": "2ᵏ - 1",
     "explanation": "A Red-Black tree of black-height achieves the minimum number of internal nodes when it has no red nodes at all—meaning every internal node is black and every path O(n",
     "difficulty": "Hard"
   },
@@ -2078,7 +2078,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 6: Binary Search Trees & Red-Black Trees",
     "topic": "Assignment 6 - Q10",
-    "question": "Let T be a Red-Black tree with n internal nodes. Let N_R and N_B denote the total number of red internal nodes and black internal nodes in T respectively. The maximum possible value of the ratio N_R / N_B is achieved when",
+    "question": "Let T be a Red-Black tree with n internal nodes. Let Nʀ and Nʙ denote the total number of red internal nodes and black internal nodes in T respectively. The maximum possible value of the ratio Nʀ / Nʙ is achieved when",
     "options": [
       {
         "letter": "A",
@@ -2468,26 +2468,26 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q3",
-    "question": "Let K_n is the complete graph with n vertices and the adjacency matrix of K_n is denoted by A(K_n). Let I_n is the identity matrix of order n and J_n is the matrix of order n whose all entries are 1. Then which of the following is true",
+    "question": "Let Kₙ is the complete graph with n vertices and the adjacency matrix of Kₙ is denoted by A(Kₙ). Let Iₙ is the identity matrix of order n and Jₙ is the matrix of order n whose all entries are 1. Then which of the following is true",
     "options": [
       {
         "letter": "A",
-        "text": "The sum of all the entris of A(K_n) is n(n-1)/2"
+        "text": "The sum of all the entris of A(Kₙ) is n(n-1)/2"
       },
       {
         "letter": "B",
-        "text": "I_n + J_n = A(K_n) ∀n ≥ 2"
+        "text": "Iₙ + Jₙ = A(Kₙ) ∀n ≥ 2"
       },
       {
         "letter": "C",
-        "text": "A(K_n) may or may not be symmetric"
+        "text": "A(Kₙ) may or may not be symmetric"
       },
       {
         "letter": "D",
-        "text": "I_n + A(K_n) = J_n ∀n ≥ 2"
+        "text": "Iₙ + A(Kₙ) = Jₙ ∀n ≥ 2"
       }
     ],
-    "correct_text": "I_n + A(K_n) = J_n ∀n ≥ 2",
+    "correct_text": "Iₙ + A(Kₙ) = Jₙ ∀n ≥ 2",
     "explanation": "In the adjacency matrix of a simple complete graph , every pair of distinct vertices is connected by an edge, so all off-diagonal entries are and all diagonal entries (no self-loops",
     "difficulty": "Medium"
   },
@@ -2950,7 +2950,7 @@ window.IAA_DATA = [
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q9",
-    "question": "Let G = (V, E) be a simple undirected connected graph. Let T_D be a depth-first search (DFS) tree of G, and let T_B be a breadth-first search (BFS) tree of G. Consider the following statements:\nStatement 1. No edge of G is a cross edge with respect to T_D. (A cross edge in G connects two vertices neither of which is an ancestor of the other in T_D.)\nStatement 2. For every edge (u, v) ∈ E, if u is at depth i and v is at depth j in T_B, then |i - j| = 1.\nThen which of the following is correct",
+    "question": "Let G = (V, E) be a simple undirected connected graph. Let Tᴅ be a depth-first search (DFS) tree of G, and let Tʙ be a breadth-first search (BFS) tree of G. Consider the following statements:\nStatement 1. No edge of G is a cross edge with respect to Tᴅ. (A cross edge in G connects two vertices neither of which is an ancestor of the other in Tᴅ.)\nStatement 2. For every edge (u, v) ∈ E, if u is at depth i and v is at depth j in Tʙ, then |i - j| = 1.\nThen which of the following is correct",
     "options": [
       {
         "letter": "A",
