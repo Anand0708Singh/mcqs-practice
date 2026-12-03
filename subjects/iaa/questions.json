@@ -756,7 +756,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q6",
-    "question": "Suppose we are sorting an array of twelve integers using quick sort, and we have just finished the first partitioning with the array looking like this: 52, 17, 110, 73, 80, 15, 112, 127, 130, 179, 140, 121 Statement 1: 112 could be a pivot. Statement 2: 127 could be a pivot.",
+    "question": "Suppose we are sorting an array of twelve integers using quick sort, and we have just finished the first partitioning with the array looking like this: 52, 17, 110, 73, 80, 15, 112, 127, 130, 179, 140, 121\nStatement 1: 112 could be a pivot.\nStatement 2: 127 could be a pivot.",
     "options": [
       {
         "letter": "A",
@@ -786,7 +786,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q7",
-    "question": "In Strassen’s matrix multiplication of order n, consider the following statements Statement 1: Number of matrix multiplication of order n/2 is reduced to 7 Statement 2: The time-complexity is Θ(n^2.61) Statement 3: It uses divide and conquer technique",
+    "question": "In Strassen’s matrix multiplication of order n, consider the following statements\nStatement 1: Number of matrix multiplication of order n/2 is reduced to 7\nStatement 2: The time-complexity is Θ(n^2.61)\nStatement 3: It uses divide and conquer technique",
     "options": [
       {
         "letter": "A",
@@ -876,7 +876,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 2: Divide and Conquer & Advanced Sorting",
     "topic": "Assignment 2 - Q10",
-    "question": "Consider the statements Statement 1: The worst case time-complexity of Quick sort is O(n²) Statement 2: The space complexity of Merge sort is O(n) Statement 3: The Quick sort and Merge sort both use Divide and Conquer technique",
+    "question": "Consider the statements\nStatement 1: The worst case time-complexity of Quick sort is O(n²)\nStatement 2: The space complexity of Merge sort is O(n)\nStatement 3: The Quick sort and Merge sort both use Divide and Conquer technique",
     "options": [
       {
         "letter": "A",
@@ -1026,7 +1026,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 3: Randomized Algorithms & Heap Data Structure",
     "topic": "Assignment 3 - Q5",
-    "question": "Which of the following option is correct? Statement 1: In a binary max heap containing n numbers, the smallest element can be found in time O(n). Statement 2: Any decision tree that can sort n elements must have height Ω(log n).",
+    "question": "Which of the following option is correct?\nStatement 1: In a binary max heap containing n numbers, the smallest element can be found in time O(n).\nStatement 2: Any decision tree that can sort n elements must have height Ω(log n).",
     "options": [
       {
         "letter": "A",
@@ -1506,7 +1506,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 5: Hash Tables & Universal Hashing",
     "topic": "Assignment 5 - Q1",
-    "question": "Given the following input (4356, 1332, 1480, 9621, 1989, 6175, 6173, 4194) and the hash function x mod 10. Which of the following statements are true? (I) 9621, 1989, 4194 hash to the same value. (II) 6175, 6173 hash to the same value. (III) All elements hash to the same value. (IV) Each element hashes to a different value.",
+    "question": "Given the following input (4356, 1332, 1480, 9621, 1989, 6175, 6173, 4194) and the hash function x mod 10.\nWhich of the following statements are true?\n(I) 9621, 1989, 4194 hash to the same value.\n(II) 6175, 6173 hash to the same value.\n(III) All elements hash to the same value.\n(IV) Each element hashes to a different value.",
     "options": [
       {
         "letter": "A",
@@ -2586,7 +2586,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 8: Graph Algorithms - Representations & Traversals",
     "topic": "Assignment 8 - Q7",
-    "question": "Consider the following statements Statement 1: Adjacency matrix of undirected graphs are symmetric. Statement 2: Adjacency matrix of directed graphs may be symmetric. The above statement is .........",
+    "question": "Consider the following statements\nStatement 1: Adjacency matrix of undirected graphs are symmetric.\nStatement 2: Adjacency matrix of directed graphs may be symmetric. The above statement is .........",
     "options": [
       {
         "letter": "A",
@@ -2767,7 +2767,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q3",
-    "question": "Consider the following statements Statement 1. Dijkstra Algorithm works efficiently in case of negative edges graph. Statement 2. Bellman Ford Algorithm works in a negative weighted cyclic graph. Which of the following is correct?",
+    "question": "Consider the following statements\nStatement 1. Dijkstra Algorithm works efficiently in case of negative edges graph.\nStatement 2. Bellman Ford Algorithm works in a negative weighted cyclic graph.\nWhich of the following is correct?",
     "options": [
       {
         "letter": "A",
@@ -2918,7 +2918,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q8",
-    "question": "Consider the following statements Statement 1. If Graph G has negative edges then Bellman-Ford Algorithm works. Statement 2. A sub path of a shortest path is a shortest path. Which of the following is correct?",
+    "question": "Consider the following statements\nStatement 1. If Graph G has negative edges then Bellman-Ford Algorithm works.\nStatement 2. A sub path of a shortest path is a shortest path.\nWhich of the following is correct?",
     "options": [
       {
         "letter": "A",
@@ -2948,7 +2948,7 @@
     "subject_name": "Introduction to Algorithms and Analysis",
     "unit": "Week 9: Minimum Spanning Trees & Shortest Paths",
     "topic": "Assignment 9 - Q9",
-    "question": "Let G = (V, E) be a simple undirected connected graph. Let T_D be a depth-first search (DFS) tree of G, and let T_B be a breadth-first search (BFS) tree of G. Consider the following statements: Statement 1. No edge of G is a cross edge with respect to T_D. (A cross edge in G connects two vertices neither of which is an ancestor of the other in T_D.) Statement 2. For every edge (u, v) ∈ E, if u is at depth i and v is at depth j in T_B, then |i - j| = 1. Then which of the following is correct",
+    "question": "Let G = (V, E) be a simple undirected connected graph. Let T_D be a depth-first search (DFS) tree of G, and let T_B be a breadth-first search (BFS) tree of G. Consider the following statements:\nStatement 1. No edge of G is a cross edge with respect to T_D. (A cross edge in G connects two vertices neither of which is an ancestor of the other in T_D.)\nStatement 2. For every edge (u, v) ∈ E, if u is at depth i and v is at depth j in T_B, then |i - j| = 1.\nThen which of the following is correct",
     "options": [
       {
         "letter": "A",

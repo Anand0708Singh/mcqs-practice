@@ -672,6 +672,7 @@ function loadQuestion(idx) {
   currentQIndexSpan.textContent = currentIndex + 1;
   currentTopicTag.textContent = q.topic || q.unit;
   currentQidTag.textContent = `Orig #Q${q.id}`;
+  questionText.style.whiteSpace = 'pre-line';
   questionText.textContent = q.question;
 
   // Render diagram/image if present
